@@ -1,1 +1,0 @@
-https://www.google.com/url?sa=t&source=web&rct=j&url=https://futurism.com/mits-portable-translator-can-convert-text-to-braille-in-real-time&ved=2ahUKEwixwIj3ypXgAhXFtY8KHRH-CboQFjADegQIBRAB&usg=AOvVaw3807mRUp94w2-bnX9CiL_F&cshid=1548854078248
