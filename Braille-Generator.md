@@ -15,7 +15,7 @@ SMS with ease.
 
 ![](https://cdn.instructables.com/FG6/OBYF/I1VZBVZC/FG6OBYFI1VZBVZC.LARGE.jpg)
 
-          Mobile Cell-phones are already available in the market but they are not user friendly with the Visually Impaired
+Mobile Cell-phones are already available in the market but they are not user friendly with the Visually Impaired
 People. So it is basically a new kind of cell-phone for the Visually Impaired People which would be user friendly for
 them. Keeping this in mind a special kind of display which would be a Matrix of Small Dc Motors is provided. Basically
 Whatever Message received by the cell phone would be converted in the Braille language i.e. dot language and then it would
