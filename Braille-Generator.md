@@ -38,37 +38,36 @@ he/she just need to press button of the circuit which we have provided to wear o
 After pressing this button four bit binary code get generated which is uniquely coded and transmitted via RF frequency in
 100 meters of range, cell phone is in build with RF receiver which can sense the signal and trigger an Alarm.......
 
-|----------------------|--------------------------------------------------------------|-----------------------|
-|Components/parts used |       Mechanisms/Working principle identified                |          Link         |
-| 1.Small DC Motor     |    Working principle of a DC motor. A motor is an electrical |
-|                           machine which converts electrical energy into mechanical 
+
+----------------------|--------------------------------------------------------------|-----------------------
+Components/parts used|       Mechanisms/Working principle identified                |          Link         
+ 1.Small DC Motor    |    Working principle of a DC motor. A motor is an electrical |
+                           machine which converts electrical energy into mechanical 
                            energy. The principle of working of a DC motor is that 
                            "whenever a current carrying conductor is placed in a 
                            magnetic field, it experiences a mechanical force".                                                                                        
-|                                                                                                            
-|                      
-|                      
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
+                                                                                                            
+                      
+                      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
