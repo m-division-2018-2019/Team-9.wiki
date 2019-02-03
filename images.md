@@ -1,1 +1,0 @@
-![](https://www.google.com/search?q=kle+technological+university&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjxupCDy57gAhXJfisKHUrYCn8Q_AUIDygC&biw=1536&bih=754#imgrc=2Pso7apOZ_I8qM:)
