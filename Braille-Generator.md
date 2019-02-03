@@ -38,16 +38,30 @@ he/she just need to press button of the circuit which we have provided to wear o
 After pressing this button four bit binary code get generated which is uniquely coded and transmitted via RF frequency in
 100 meters of range, cell phone is in build with RF receiver which can sense the signal and trigger an Alarm.......
 
-
-----------------------|--------------------------------------------------------------|-----------------------
+Column 1|Column 2|Column 3
+-|-|-
 Components/parts used|       Mechanisms/Working principle identified                |          Link         
- 1.Small DC Motor    |    Working principle of a DC motor. A motor is an electrical |
-                           machine which converts electrical energy into mechanical 
-                           energy. The principle of working of a DC motor is that 
-                           "whenever a current carrying conductor is placed in a 
-                           magnetic field, it experiences a mechanical force".                                                                                        
-                                                                                                            
-                      
+ 1.Small DC Motor    |    Working principle of a DC motor. A motor is an electrical 
+                     |     machine which converts electrical energy into mechanical  |
+                     |    energy. The principle of working of a DC motor is that    |
+                     |   "whenever a current carrying conductor is placed in a      | 
+                     |      magnetic field, it experiences a mechanical force".     |                                                                                   
+
+
+ 2. GSM module            It is use to provide serial data through 9-pin connector to serial to parallel converter(74164).it provide data in form of 7bit ASCII Code. It works on AT-commands which are given through laptop or computer. Full Type Approved Quad Band Embedded GSM Module (GSM 850/900 1800/1900) [7] with AT command [7] set and RS232 interface on CMOS level. This GSM wireless data module is the ready a solution for remote wireless applications, machine to machine or user to machine and remote data communications in all vertical market applications. 
+
+ 3. LCD crystal   
+    display      Liquid crystal display screen works on the principle of blocking light rather than emitting light. LCD's requires backlight as they do not emits light by them. We always use devices which are made up of LCD's displays which are replacing the use of cathode ray tube.
+
+ 4. RF transmitter
+    and receiver   -    RF signals travel in the transmitter and receiver even when there is an obstruction. ... RF transmitter receives serial data and transmits to the receiver through an antenna which is connected to the 4th pin of the transmitter. When logic 0 applied to transmitter then there is no power supply in transmitter.
+
+
+ 5. Receiver module -  An RF transmitter receives serial data and transmits it wirelessly through RF through its antenna connected at pin4. The transmission occurs at the rate of 1Kbps - 10Kbps.The transmitted data is received by an RF receiver operating at the same frequency as that of the transmitter.
+ ![](https://www.elprocus.com/wp-content/uploads/2013/07/3pin-Working-of-RF-transimitter-Modulee1.jpg)
+
+6. Buzzer  - Working Principle of Magnetic Buzzers. The vibrating disk in a magnetic buzzer is attracted to the pole by the magnetic field. When an oscillating signal is moved through the coil, it produces a fluctuating magnetic field which vibrates the disk at a frequency equal to that of the drive signal.
+
                       
 
 
