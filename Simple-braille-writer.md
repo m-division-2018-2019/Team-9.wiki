@@ -1,0 +1,2 @@
+Introduction
+    The fascinating triangle of conversion technologies arise between text,speech and braille. These are enabling technologies that allow speech to be converted into text as might happen in the creation of a letter , that allows text to be converted into speech as might happen in the reading of a book for enjoyment and then , the additional steps taking text into braille for the braille user.
