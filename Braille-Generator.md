@@ -38,48 +38,43 @@ he/she just need to press button of the circuit which we have provided to wear o
 After pressing this button four bit binary code get generated which is uniquely coded and transmitted via RF frequency in
 100 meters of range, cell phone is in build with RF receiver which can sense the signal and trigger an Alarm.......
 
-Column 1|Column 2|Column 3
--|-|-
-Components/parts used|       Mechanisms/Working principle identified                |          Link         
- 1.Small DC Motor    |    Working principle of a DC motor. A motor is an electrical 
-                     |     machine which converts electrical energy into mechanical  |
-                     |    energy. The principle of working of a DC motor is that    |
-                     |   "whenever a current carrying conductor is placed in a      | 
-                     |      magnetic field, it experiences a mechanical force".     |                                                                                   
-
-
- 2. GSM module            It is use to provide serial data through 9-pin connector to serial to parallel converter(74164).it provide data in form of 7bit ASCII Code. It works on AT-commands which are given through laptop or computer. Full Type Approved Quad Band Embedded GSM Module (GSM 850/900 1800/1900) [7] with AT command [7] set and RS232 interface on CMOS level. This GSM wireless data module is the ready a solution for remote wireless applications, machine to machine or user to machine and remote data communications in all vertical market applications. 
-
- 3. LCD crystal   
-    display      Liquid crystal display screen works on the principle of blocking light rather than emitting light. LCD's requires backlight as they do not emits light by them. We always use devices which are made up of LCD's displays which are replacing the use of cathode ray tube.
-
- 4. RF transmitter
-    and receiver   -    RF signals travel in the transmitter and receiver even when there is an obstruction. ... RF transmitter receives serial data and transmits to the receiver through an antenna which is connected to the 4th pin of the transmitter. When logic 0 applied to transmitter then there is no power supply in transmitter.
-
-
- 5. Receiver module -  An RF transmitter receives serial data and transmits it wirelessly through RF through its antenna connected at pin4. The transmission occurs at the rate of 1Kbps - 10Kbps.The transmitted data is received by an RF receiver operating at the same frequency as that of the transmitter.
- ![](https://www.elprocus.com/wp-content/uploads/2013/07/3pin-Working-of-RF-transimitter-Modulee1.jpg)
-
-6. Buzzer  - Working Principle of Magnetic Buzzers. The vibrating disk in a magnetic buzzer is attracted to the pole by the magnetic field. When an oscillating signal is moved through the coil, it produces a fluctuating magnetic field which vibrates the disk at a frequency equal to that of the drive signal.
-
+Components/parts used|Mechanisms/Working principle identified|Link
+-|-|-       
+1.Small DC Motor|Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in magnetic field, it experiences a mechanical force".|http://dept.ru.ac.bd/apee/sites/default/files/DC%20MotorsRU.pdf      
+2.GSM module|It is use to provide serial data through 9-pin connector to serial to parallel converter(74164).It works on AT-commands which are given through laptop or computer.Full Type Approved Quad Band Embedded GSM Module (GSM 850/900 1800/1900) [7] with AT command [7] set and RS232 interface on CMOS level.This GSM wireless data module is the ready a solution for remote wireless applications, machine to machine or user to machine and remote data communications in all vertical market applications.|file:///C:/Users/MOHAN%20B%20ARKASALI/Downloads/GSMModule%20(1).pdf
+3.LCD crystal display|Liquid crystal display screen works on the principle of blocking light rather than emitting light.LCD's requires back light as they do not emits light by them. We always use devices which are made up of LCD's display which are replacing the use of cathode ray tube.|https://components101.com/buzzer-pinout-working-datasheet
+4.RF transmitter and receiver|RF signals travel in the transmitter and receiver even when there is an obstruction.RF transmitter receives serial data and transmits to the receiver through an antenna which is connected to the 4th pin of the transmitter.|https://www.engineersgarage.com/electronic-components/rf-module- transmitter-receiver
+5.Receiver module|An RF transmitter receives serial data and transmits it wirelessly through RF through its antenna connected at pin4.The transmission occurs at the rate of 1Kbps-10Kbps.The transmitted data is received by an RF receiver operating at the same frequency as that of the transmitter.|https://www.engineersgarage.com/electronic-components/rf-module-transmitter-receiver
+6.Buzzer|Working Principle of Magnetic Buzzers.The vibrating disk in a magnetic buzzer is attracted to the pole by the magnetic field.When an oscillating signal is moved through the coil,it produces a fluctuating magnetic field which vibrates the disk at a frequency equal to that of the drive signal.|https://components101.com/buzzer-pinout-working-datasheet
                       
+# Small DC motor
+![](https://www.elprocus.com/wp-content/uploads/2014/03/112.jpg)
+# GSM Module
+![](https://5.imimg.com/data5/GH/VG/MY-39950296/gsm-module-sim900a-modem-with-sma-antenna-500x500.jpg)
+# LCD crystle display
+![](https://images-na.ssl-images-amazon.com/images/I/41orT%2BII8xL._SX385_.jpg)
+# RF transmitter and receiver
+![](http://robotechshop.com/wp-content/uploads/2016/04/RF-Transmitter-Receiver-Pair.jpg)
+# Receiver module
+![](https://www.rfsolutions.co.uk/images/16-channel-smd-gps-receiver-module-p82-80_medium.jpg)
+# Buzzer
+![](https://cdn.shopify.com/s/files/1/2640/3158/products/Squishy-Circuits_Piezzo-Buzzer.jpg?v=1525723149)
 
 
+#  PCB Designing 
+![](https://cdn.instructables.com/FED/DM5M/I1WH6MOZ/FEDDM5MI1WH6MOZ.LARGE.jpg?auto=webp)
 
+# Making of Braille Display.
+![](https://cdn.instructables.com/FCF/TIES/I1XEIR0P/FCFTIESI1XEIR0P.LARGE.jpg)
+Single braille character made up of six dots in arrangement of 3 x 2 format
 
+To make braille display do following steps:
+1. Take an thick acrylic sheet of 4 x 4 inch
+2. Make six holes in combination of 3 x 2 to form one character where the diameter of the hole is slightly grater than our small dc vibrator motor
+3.Now fix all motors in that holes and make connections on the braille display circuit board which we have made in circuit designing step
+And then it is followed by Coding.
 
-
-
-
-
-
-
-
-
-
-
-
-
+In this competiting world ,Braille language enabled cellphone is really helpful and advanced solution for visually impaired people.
 
 
 
