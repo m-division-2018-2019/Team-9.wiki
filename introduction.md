@@ -1,3 +1,2 @@
 |--|---|---|
 |component|mechanism|link|
-|microprocessor| |
