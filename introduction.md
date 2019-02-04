@@ -1,0 +1,1 @@
+![](https://www.google.com/search?tbm=isch&q=kle+technological+university&chips=q:kle+technological+university,g_1:logo:0a9DxR7vcBY%3D&usg=AI4_-kScyYS6mKVMxbuiVEITqd8epfC0hw&sa=X&ved=0ahUKEwi0-ov0nqHgAhUHiHAKHVOHDJsQ4lYIKygC&biw=1536&bih=754&dpr=1.25#imgrc=EfOcF4g2FsUSFM:)
