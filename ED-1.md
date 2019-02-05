@@ -42,6 +42,7 @@ c.Device should be child friendly(easy to use,easy to carry).
 
 **1.2 Prioritize the identified design objectives**
 /***
+
 |Goals    |Safety    |Cost efficient    |User friendly   |Score    |
 |---------|----------|------------------|----------------|---------|
 |Safety   |***       |1                 |1               |2        |
