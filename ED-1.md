@@ -11,6 +11,7 @@ Exploration Team
 Visually impaired people
 
 |Questions such as|This question helps the designer to|
+|-----|----|
 |1.How to make visually impaired peoples easier,efficient,better and advanced?|Establish client's objectives|
 |2.How to familiarize the visually impaired with electronic devices of the modern world?|
 |3.In what ways to increase the literacy of the braille script amongst the legally blind?|
