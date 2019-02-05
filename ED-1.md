@@ -18,7 +18,7 @@ Visually impaired people
 |4.What measures are to be taken to increase access on text which is not readily available in electronic form-manuals,brochures,receipts,class handouts and more?|
 |5.What can we do to increase competition and innovation and lower prices in the braille technology market?|
 |6.How can the device help to increase both likelihood of being employed and an overall higher earning potential for the blind and visually impaired?|
-|7.What should be the maximum cost of the device?-Maximum cost of 12000|Identify constraints|
+|7.What should be the maximum cost of the device?-Maximum cost of Rs.12000|Identify constraints|
 |8.What should be the dimensions of the device?-Size of an adults hand|
 |9.How many characters are to be displayed at a time?-6|
 |10.In what duration do you want the product?-3 months|
