@@ -1,0 +1,7 @@
+Introduction
+
+   A braille display is a tactile device that takes a text or PDF file from a computer which is converted from image that has been captured and protrudes braille dots for the visually impaired person to read . There were various types of braille display devices,these devices employ several types of actuators.The solenoid type device prints out braille using the movement of a plunger in the coil.The device based on piezoelectric materials exploits the characteristics that the length changes depending on the applied voltage.The shape memory alloy is also used in the braille display because the deformed shape tends to restore to the original state when heated.
+
+Working 
+
+   Visually impaired people can easily read the text which is in braille script.Braille script uses a set of raised dots that can be felt with a finger . The text which is not in braille has to be converted , camera module is used to capture the image of the text using mobile camera through droid cam . The acquired image is then applied to the image pre-processing the unwanted noise in the image is removed by appropriate size and converted into grey scale image such that it will be more useful for further processing . The grey scale image is then converted to binary image . After pre-processing the image, it will be converted to text from by using OCR command in matlab.
