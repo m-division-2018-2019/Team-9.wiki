@@ -11,3 +11,4 @@ column 1|column 2|column 3
 component|mechanism|link
 A breadboard|A simple compilation of some breadboard illustrations to show how the connections are set up within the breadboard  . The main section within the center of the breadboard is the prototyping area . This area consists of holes that are connected together in 5 hole rows . There is a channel between the two sets of rows for placing chips that have pins on both sides . There are also power along the sides of the breadboard for running power and ground around the entire board.|www.insructables.com
 a Raspberry pi 3 model B+|An SD card inserted into the slot on the board acts as the hard drive for the Raspberry pi . It is powered by USB and the video output can be hooked up to a traditional RCA TV set a more modern monitor or even a TV using the HDMI port.|https://computer.howstuffworks.com
+
