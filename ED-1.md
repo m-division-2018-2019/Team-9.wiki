@@ -9,7 +9,7 @@ Exploration Team
 
 # Users
 Visually impaired people
-
+****
 |Questions such as|This question helps the designer to|
 |-----|----|
 |1.How to make visually impaired peoples easier,efficient,better and advanced?|Establish client's objectives|
@@ -29,3 +29,45 @@ Visually impaired people
 |12.How can we connect the device to mobile devices and computers?|
 |13.How should the device interact with the visually impaired?|
 |14.What learning is expected for the blind?|
+
+|Observation and from Lit.Survey|Requirements|
+|----|----|
+|1.Based on the size of other braille generators and the size that a person can easily carry|The device's total weight should not exceed the size of an child's hand|
+|2.A child starts identifying alphabets,numbers and colours beginning from 3 years|The device is most suitable from the age of 3|
+|3.Based on the cost of competing products in the market|Cost of the device should lie in the range of Rs 10,000 to Rs 12000|
+|4.Child has tendency to take the attractive and colourful things to mouth|Material used should be non toxic and should not have sharp edges|
+
+**1.1 List of design objectives**
+a.Device must be made safe(use of non toxic material,no sharp edges).
+b.Device must be affordable(less initial cost,low maintenance).
+c.Device should be child friendly(easy to use,easy to carry).
+
+**1.2 Prioritize the identified design objectives**
+|Goals|Safety|Cost efficient|User friendly|Score|
+|---|---|---|---|---|
+|Safety|***|1|1|2|
+|Affordable|0|***|1|1
+|User friendly|0|0|***|0|
+
+The objectives in order of decreasing value of importance and the list is
+1.Safety
+2.Cost
+3.User friendly
+
+Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
+
+**"Design a device for visually impaired which should be safe,affordable and child friendly".**
+
+1.3 Identify constraints
+1.Cost of the device should not exceed Rs 12000/-
+2.It should fit in a child's hand.
+
+**Revised Problem Definition:"Design a device for the visually impaired from the age of 3 which should be safe,affordable and child friendly".Cost of the device should not exceed Rs 12000/- and its size equal to a child's hand."**
+
+**1.4 Establish functions**
+1.Device should scan text and convert it to braille in real time
+2.Device should accept text from the visually challenged and communicate the braille result of text to the visually challenged.
+3.Connected to mobile devices and computer.
+
+Revised Problem Definition:"Design an attractive and interactive toy for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 12000/- 
+
