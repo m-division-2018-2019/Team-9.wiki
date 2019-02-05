@@ -41,11 +41,11 @@ b.Device must be affordable(less initial cost,low maintenance).
 c.Device should be child friendly(easy to use,easy to carry).
 
 **1.2 Prioritize the identified design objectives**
-|Goals|Safety|Cost efficient|User friendly|Score|
-|---|---|---|---|---|
-|Safety|***|1|1|2|
-|Affordable|0|***|1|1|
-|User friendly|0|0|***|0|
+|__Goals__|__Safety__|__Cost efficient__|__User friendly__|__Score__|
+|---------|----------|------------------|-----------------|---------|
+|Safety   |***       |1                 |1                |2        |
+|Affordable|0        |***                |1               |1        |
+|User friendly|0     |0                  |***             |0        |
 
 The objectives in order of decreasing value of importance and the list is
 1.Safety
@@ -67,5 +67,5 @@ Based on the information gathered through interaction with client,initial survey
 2.Device should accept text from the visually challenged and communicate the braille result of text to the visually challenged.
 3.Connected to mobile devices and computer.
 
-Revised Problem Definition:"Design an attractive and interactive toy for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 12000/- 
+Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 12000/- 
 
