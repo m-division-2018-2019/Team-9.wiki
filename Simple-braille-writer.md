@@ -3,6 +3,7 @@ Introduction
     The spectral analysis of speech is an important theoretical and practical component of this introductory material.Then this is followed by sections that examine the three technologies , speech-to-text ,text-to-speech and braille conversion in detail.These sections describe the technological principles used and the equipment and applications that follow . The section on braille conversion  has additional material on more specialized braille application like braille refreshable dispalys , reading machines and access to telecommunication devices.
 
 
+
 column 1|column 2|column 3
 --------|--------|--------
 component|mechanism|link
