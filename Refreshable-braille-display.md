@@ -28,7 +28,7 @@ OpenBraille uses widely available parts on the market. Most of the components ar
 
 **Building the Frame**
 ![](https://cdn.instructables.com/FYY/168X/J8QGEYKH/FYY168XJ8QGEYKH.LARGE.jpg?auto=webp&width=830&crop=3:2)
-https://cdn.instructables.com/FYY/168X/J8QGEYKH/FYY168XJ8QGEYKH.LARGE.jpg?auto=webp&width=830&crop=3:2
+
 __
 A little bit of wood working. It should really be an enclosed casing for security but on the mean time it’s only a frame. It’s basically a plywood board put together to support the parts. 
 
@@ -70,7 +70,7 @@ There are 4 rods. Two linear rods for the bearings and two lead screws rods. All
 
 **Connecting the Electronics**
 
-![](https://cdn.instructables.com/FFI/08NT/J8QGOH94/FFI08NTJ8QGOH94.LARGE.jpg?auto=webp&width=900)https://cdn.instructables.com/FFI/08NT/J8QGOH94/FFI08NTJ8QGOH94.LARGE.jpg?auto=webp&width=900
+![](https://cdn.instructables.com/FFI/08NT/J8QGOH94/FFI08NTJ8QGOH94.LARGE.jpg?auto=webp&width=900)
 
 First, we need to place the stepper drivers in the ramps board (big red board in the pictures). There is place for 5 drivers, we will only use the first 3, as labeled in the board insert the drivers for the X, Y and Z(only one). The drivers (small red in the pictures) have to be inserted the right way, so look at the pictures before inserting the pins in the headers. Now the ramps board can be added to the arduino (blue board in the pictures).
 
