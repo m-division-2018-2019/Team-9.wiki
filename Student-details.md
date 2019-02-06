@@ -1,7 +1,3 @@
 
-1324|sumant| ashwin
-|roll no|name|guide|
-|-----|-------|----------|
-|1371|shreya|ashwin sir|
-
+Rashmi Mohan Arkasali    Shreya C Hosagoudar     Shreyas Nagathan      Sumant Hebbar
 
