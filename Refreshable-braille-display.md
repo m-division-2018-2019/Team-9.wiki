@@ -34,9 +34,7 @@ A little bit of wood working. It should really be an enclosed casing for securit
 
 **Machining the Pins**
 
-https://cdn.instructables.com/FLZ/DZLW/J8QGEZNJ/FLZDZLWJ8QGEZNJ.LARGE.jpg?auto=webp&width=400
-
-First of all, the head of the nail has to be cut. The other end of the nail has to be grinded round, this is what will emboss the dots, so, make it pretty.
+![](https://cdn.instructables.com/FLZ/DZLW/J8QGEZNJ/FLZDZLWJ8QGEZNJ.LARGE.jpg?auto=webp&width=400)First of all, the head of the nail has to be cut. The other end of the nail has to be grinded round, this is what will emboss the dots, so, make it pretty.
 
 Then, we have to make a hole on the nut. Use a punch to guide the hole. Then, use the dremmel to finish the hole.
 
