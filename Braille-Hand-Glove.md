@@ -4,20 +4,17 @@ https://www.bing.com/images/search?view=detailV2&ccid=a2Phys5Q&id=3531E0B255A46A
 [Working Prototype](https://www.youtube.com/watch?v=YayaQAAZCz0&feature=youtu.be)
 Step 1:List of Components
 ![](https://cdn.instructables.com/FWB/X67R/I5J574G3/FWBX67RI5J574G3.LARGE.jpg)
-| Sl.No. | Components | Mechanism/Working Principle | 
-| ------ | ------ | ------ | 
-| 1 | Slot Sensors | Precise detection of pointer positions Standardised housing |                  |
-                   | Certification to ATEX and IECEx |
-                   | For the connection to intrinsically safe circuits thanks to NAMUR interface |
-                   |  Wide operating temperature range |
-| 2 | Vibration motors | A mechanical device which generates vibrations with unbalanced force on its driveshaft |
-| 3 | Vibration motor driver IC DRV1117 | Allows for constant vibratory force during operation |
-| 4 | Comparator IC LM324 | Dvice that compares two voltages or currents and outputs digital signal indicating larger |
-| 5 | AVR Micro controller development board (ATMEGA 8) | Control device which incorporates a microprocessor |
-| 6 | CC 2500 Trans receiver (Radio Frequency module) | Consists of transmitter and reciever |
-| 7 | 6 Potentiometers | |
-| 8 | Woolen Gloves | |
-| 9 | Power Supplies | |
+|Sl.No.|Components|Mechanism/Working Principle| 
+|-|-|-| 
+|1|Slot Sensors|
+|2|Vibration motors|A mechanical device which generates vibrations with unbalanced force on its driveshaft|
+|3|Vibration motor driver IC DRV1117|Allows for constant vibratory force during operation|
+|4|Comparator IC LM324 | Dvice that compares two voltages or currents and outputs digital signal indicating larger|
+|5|AVR Micro controller development board (ATMEGA 8)|Control device which incorporates a microprocessor|
+|6|CC 2500 Trans receiver (Radio Frequency module)|Consists of transmitter and reciever|
+|7|6 Potentiometers||
+|8|Woolen Gloves||
+|9|Power Supplies||
 Step 2:Mounting Vibratory Motors on the glove
 A total of six vibration motors are used in the project. the vibration motors are placed on the five fingers and palm as shown in the figure.
 Step 3:Mounting Slot Sensors on the glove
