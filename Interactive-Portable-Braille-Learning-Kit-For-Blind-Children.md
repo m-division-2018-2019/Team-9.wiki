@@ -15,7 +15,7 @@ Components/Parts used:
 
 3.Memory Card module
 
-4. 8 Push buttons
+4.8 Push buttons
 
 **Outer Body**
 
