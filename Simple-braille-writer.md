@@ -3,6 +3,7 @@ Introduction
 
 
     The fascinating triangle of conversion technologies arise between text,speech and braille. These are enabling technologies that allow speech to be converted into text as might happen in the creation of a letter , that allows text to be converted into speech as might happen in the reading of a book for enjoyment and then , the additional steps taking text into braille for the braille user.The every day application of these technologies in making information and computers accessible to the visually impaired is an important  assistive technology area.
+
     The spectral analysis of speech is an important theoretical and practical component of this introductory material.Then this is followed by sections that examine the three technologies , speech-to-text ,text-to-speech and braille conversion in detail.These sections describe the technological principles used and the equipment and applications that follow . The section on braille conversion  has additional material on more specialized braille application like braille refreshable dispalys , reading machines and access to telecommunication devices.
 
 
