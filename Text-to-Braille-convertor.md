@@ -35,7 +35,7 @@ Figure 7
 Below Flowchart shows the block schematic of our project. It shows that the raw text is captured by the
 camera. The camera then sends the Captured Image to the micro-Controller (Raspberry Pi) Which in turn
 converts it into Braille Text.
-RAW TEXT->CAMERA->RASPBERRY PI->BRAILLE->TEXT POPPER
+
 
 
 
