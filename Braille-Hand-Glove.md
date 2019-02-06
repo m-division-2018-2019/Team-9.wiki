@@ -15,7 +15,8 @@ AVR Micro controller development board (ATMEGA 8)|Control device which incorpora
 CC 2500 Trans receiver (Radio Frequency module)|Consists of transmitter and reciever|<https://en.wikipedia.org/wiki/Transceiver>
 6 Potentiometers|Three terminal device with sliding or rotating contact acting as voltage divider|<https://en.wikipedia.org/wiki/Potentiometer>
 Woolen Gloves||
-Power Supplies|Supplies power|
+Power Supplies|Supplies power||
+
 Step 2:Mounting Vibratory Motors on the glove
 A total of six vibration motors are used in the project. the vibration motors are placed on the five fingers and palm as shown in the figure.
 Step 3:Mounting Slot Sensors on the glove
