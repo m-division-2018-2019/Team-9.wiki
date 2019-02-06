@@ -42,35 +42,35 @@ Finally, with a soldering station, add a drop of thin on the nut so to fix the p
 
 **Assembling the Encoder**
 
-https://cdn.instructables.com/FJG/1MTN/J8QGEZS7/FJG1MTNJ8QGEZS7.LARGE.jpg?auto=webp&width=800
+![](https://cdn.instructables.com/FJG/1MTN/J8QGEZS7/FJG1MTNJ8QGEZS7.LARGE.jpg?auto=webp&width=800)
 
 The 3d printed parts have to be cleaned for them to fit nicely. The holes for the pins are smaller. Therefore, by using a dremmel with a bit of the size of the pins the holes will be perfect.
 
 **Building the Roller**
 
-https://cdn.instructables.com/FIQ/AGWX/J8QGF06Q/FIQAGWXJ8QGF06Q.LARGE.jpg?auto=webp&width=800
+![](https://cdn.instructables.com/FIQ/AGWX/J8QGF06Q/FIQAGWXJ8QGF06Q.LARGE.jpg?auto=webp&width=800)
 
 The roller can now be mounted in the bearing support with two M3 screws.
 
 **Screwing the Rods**
 
-https://cdn.instructables.com/FMP/05H8/J8QGF0DU/FMP05H8J8QGF0DU.LARGE.jpg?auto=webp&width=800&crop=3:2
+![](https://cdn.instructables.com/FMP/05H8/J8QGF0DU/FMP05H8J8QGF0DU.LARGE.jpg?auto=webp&width=800&crop=3:2)
 
 There are 4 rods. Two linear rods for the bearings and two lead screws rods. All the rods have to be in the same plane. For that, there are four spacers that go underneath the lead screws brackets.All the rods have to be parallel. For the linear rods to be parallel use the Calibration_spacer and the Endstop_holder. For the lead screws to be parallel to the linear rods use the roller assembly and the encoder assemble. Places the assemblies on the far right and screw the brackets into the board. Place the assemblies on the far left and screw the rest of the brackets. The lead screw should be free to turn.
 
 **Adding the Steppers**
 
-https://cdn.instructables.com/FLF/7XHT/J8QGOGAB/FLF7XHTJ8QGOGAB.LARGE.jpg?auto=webp&width=800
+![](https://cdn.instructables.com/FLF/7XHT/J8QGOGAB/FLF7XHTJ8QGOGAB.LARGE.jpg?auto=webp&width=800)
 
  Screw the support into the stepper and insert the coupler into the shaft. Make sure its straight and screw the support into the board.
 
 **Mounting the Z axis and Power Supply**
 
-https://cdn.instructables.com/FL3/ILQL/J8QGPB2W/FL3ILQLJ8QGPB2W.LARGE.jpg?auto=webp&width=800
+![](https://cdn.instructables.com/FL3/ILQL/J8QGPB2W/FL3ILQLJ8QGPB2W.LARGE.jpg?auto=webp&width=800)
 
 **Connecting the Electronics**
 
-https://cdn.instructables.com/FFI/08NT/J8QGOH94/FFI08NTJ8QGOH94.LARGE.jpg?auto=webp&width=900
+![](https://cdn.instructables.com/FFI/08NT/J8QGOH94/FFI08NTJ8QGOH94.LARGE.jpg?auto=webp&width=900)https://cdn.instructables.com/FFI/08NT/J8QGOH94/FFI08NTJ8QGOH94.LARGE.jpg?auto=webp&width=900
 
 First, we need to place the stepper drivers in the ramps board (big red board in the pictures). There is place for 5 drivers, we will only use the first 3, as labeled in the board insert the drivers for the X, Y and Z(only one). The drivers (small red in the pictures) have to be inserted the right way, so look at the pictures before inserting the pins in the headers. Now the ramps board can be added to the arduino (blue board in the pictures).
 
