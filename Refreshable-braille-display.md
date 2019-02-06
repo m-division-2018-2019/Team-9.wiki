@@ -24,12 +24,12 @@ OpenBraille uses widely available parts on the market. Most of the components ar
 
 **Printing the Parts**
 
-https://cdn.instructables.com/FCE/Y01L/J8QGEY72/FCEY01LJ8QGEY72.LARGE.jpg?auto=webp&crop=3:2
+![](https://cdn.instructables.com/FCE/Y01L/J8QGEY72/FCEY01LJ8QGEY72.LARGE.jpg?auto=webp&crop=3:2)
 
 **Building the Frame**
-
+![](https://cdn.instructables.com/FYY/168X/J8QGEYKH/FYY168XJ8QGEYKH.LARGE.jpg?auto=webp&width=830&crop=3:2)
 https://cdn.instructables.com/FYY/168X/J8QGEYKH/FYY168XJ8QGEYKH.LARGE.jpg?auto=webp&width=830&crop=3:2
-
+__
 A little bit of wood working. It should really be an enclosed casing for security but on the mean time it’s only a frame. It’s basically a plywood board put together to support the parts. 
 
 **Machining the Pins**
