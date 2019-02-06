@@ -8,7 +8,7 @@ Step 1:List of Components
 Components|Mechanism/Working Principle|link
 -|-|- 
 Slot Sensors|Slot sensors, sometimes called optical fork sensors because of their "forked" shape, detect objects that pass between the two arms—one with the emitter, the other with the receiver. The fixed slot width provides reliable opposed-mode sensing of objects as small as 0.30 mm.|<https://www.bannerengineering.com/us/en/products/sensors/slot-sensors-and-part-sensing-arrays.html#all>
-Vibration motors|A mechanical device which generates vibrations with unbalanced force on its driveshaft|<www.vibratormotor.in/>
+Vibration motors|A mechanical device which generates vibrations with unbalanced force on its driveshaft|www.vibratormotor.in/
 Vibration motor driver IC DRV1117|Allows for constant vibratory force during operation|
 Comparator IC LM324|Dvice that compares two voltages or currents and outputs digital signal indicating larger|<https://en.wikipedia.org/wiki/Comparator>
 AVR Micro controller development board (ATMEGA 8)|Control device which incorporates a microprocessor|<https://en.wikipedia.org/wiki/Microcontroller>
