@@ -1,8 +1,5 @@
 # Designers:
-Rashmi Mohan Arkasali
-Shreya C Hosagoudar
-Shreyas Nagathan
-Sumant Hebbar
+1.Rashmi Mohan Arkasali  2.Shreya C Hosagoudar  3.Shreyas Nagathan  4.Sumant Hebbar
 
 # Clients
 Exploration Team
