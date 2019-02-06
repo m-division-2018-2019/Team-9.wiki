@@ -1,7 +1,10 @@
 ![](https://cdn.instructables.com/F39/IFWK/I5J57AD6/F39IFWKI5J57AD6.RECT2100.jpg)
 ![](https://cdn.instructables.com/FOA/4JRI/I50XEDUU/FOA4JRII50XEDUU.MEDIUM.jpg)
+
 Step 1:List of Components
+
 ![](https://cdn.instructables.com/FWB/X67R/I5J574G3/FWBX67RI5J574G3.LARGE.jpg)
+
 Components|Mechanism/Working Principle|link
 -|-|- 
 Slot Sensors|Slot sensors, sometimes called optical fork sensors because of their "forked" shape, detect objects that pass between the two arms—one with the emitter, the other with the receiver. The fixed slot width provides reliable opposed-mode sensing of objects as small as 0.30 mm.|<https://www.bannerengineering.com/us/en/products/sensors/slot-sensors-and-part-sensing-arrays.html#all>
