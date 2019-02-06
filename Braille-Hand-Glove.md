@@ -1,6 +1,5 @@
 ![](https://cdn.instructables.com/F39/IFWK/I5J57AD6/F39IFWKI5J57AD6.RECT2100.jpg)
 ![](https://cdn.instructables.com/FOA/4JRI/I50XEDUU/FOA4JRII50XEDUU.MEDIUM.jpg)
-[Working Prototype](https://www.youtube.com/watch?v=YayaQAAZCz0&feature=youtu.be)
 Step 1:List of Components
 ![](https://cdn.instructables.com/FWB/X67R/I5J574G3/FWBX67RI5J574G3.LARGE.jpg)
 Components|Mechanism/Working Principle|link
