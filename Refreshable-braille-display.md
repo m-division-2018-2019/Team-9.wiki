@@ -1,6 +1,6 @@
 **# Refreshable Braille Display**
 
-https://cdn.instructables.com/FVP/6JL3/J8QGET9D/FVP6JL3J8QGET9D.LARGE.jpg?auto=webp&width=634&crop=3:2
+![](https://cdn.instructables.com/FVP/6JL3/J8QGET9D/FVP6JL3J8QGET9D.LARGE.jpg?auto=webp&width=634&crop=3:2)
 
  A mechanical braille embosser cost over a 1000$USD and an electric goes from 3000$ up to 5000$. This isn’t, by any means, a finish product. This  machine is an open source project, and there is  tremendous potential to improve its design. OpenBraille will reduce the cost of these printers and it will allow anyone with a visual imparity to read and write.  Because it’s harder to build a precise machine out of 3D printed parts, I we chose a different system. Instead of impacting and applying all the energy in a single hit, OpenBraille uses a physical encoder and a roller. This way, the embossing is gradually done and the parts can be easily printed.
 
