@@ -1,22 +1,20 @@
-![](https://www.bing.com/images/search?view=detailV2&ccid=a2Phys5Q&id=3531E0B255A46A3A65010BC1ED7D335C6B7DEDBE&thid=OIP.a2Phys5Q46oxnMaFjIUxQAHaGK&mediaurl=https%3a%2f%2fcdn.instructables.com%2fF39%2fIFWK%2fI5J57AD6%2fF39IFWKI5J57AD6.RECT2100.jpg&exph=575&expw=691&q=Braille+Hand+Glove&simid=608026338135705880&selectedIndex=0&ajaxhist=0)
-![](https://www.bing.com/images/search?view=detailV2&ccid=a2Phys5Q&id=3531E0B255A46A3A65010BC1ED7D335C6B7DEDBE&thid=OIP.a2Phys5Q46oxnMaFjIUxQAHaGK&mediaurl=https%3A%2F%2Fcdn.instructables.com%2FF39%2FIFWK%2FI5J57AD6%2FF39IFWKI5J57AD6.RECT2100.jpg&exph=575&expw=691&q=Braille+Hand+Glove&simid=608026338135705880&selectedindex=0&ajaxhist=0&vt=0)
-https://www.bing.com/images/search?view=detailV2&ccid=a2Phys5Q&id=3531E0B255A46A3A65010BC1ED7D335C6B7DEDBE&thid=OIP.a2Phys5Q46oxnMaFjIUxQAHaGK&mediaurl=https%3A%2F%2Fcdn.instructables.com%2FF39%2FIFWK%2FI5J57AD6%2FF39IFWKI5J57AD6.RECT2100.jpg&exph=575&expw=691&q=Braille+Hand+Glove&simid=608026338135705880&selectedindex=0&ajaxhist=0&vt=0
+![](https://cdn.instructables.com/F39/IFWK/I5J57AD6/F39IFWKI5J57AD6.RECT2100.jpg)
+https://cdn.instructables.com/FOA/4JRI/I50XEDUU/FOA4JRII50XEDUU.MEDIUM.jpg
 [Working Prototype](https://www.youtube.com/watch?v=YayaQAAZCz0&feature=youtu.be)
 Step 1:List of Components
 ![](https://cdn.instructables.com/FWB/X67R/I5J574G3/FWBX67RI5J574G3.LARGE.jpg)
 
 Components|Mechanism/Working Principle|link
 -|-|- 
-Slot Sensors|uiuiu|link
-Vibration motors|A mechanical device which generates vibrations with unbalanced force on its driveshaft|link
-Vibration motor driver IC DRV1117|Allows for constant vibratory force during operation|link
-Comparator IC LM324|Dvice that compares two voltages or currents and outputs digital signal indicating larger|link
-AVR Micro controller development board (ATMEGA 8)|Control device which incorporates a microprocessor|link
-CC 2500 Trans receiver (Radio Frequency module)|Consists of transmitter and reciever|link
-6 Potentiometers|yuyu|link
-Woolen Gloves|ghgh|link
-Power Supplies|hj|link
-
+Slot Sensors|Slot sensors, sometimes called optical fork sensors because of their "forked" shape, detect objects that pass between the two arms—one with the emitter, the other with the receiver. The fixed slot width provides reliable opposed-mode sensing of objects as small as 0.30 mm.|<https://www.bannerengineering.com/us/en/products/sensors/slot-sensors-and-part-sensing-arrays.html#all>
+Vibration motors|A mechanical device which generates vibrations with unbalanced force on its driveshaft|<www.vibratormotor.in/>
+Vibration motor driver IC DRV1117|Allows for constant vibratory force during operation|
+Comparator IC LM324|Dvice that compares two voltages or currents and outputs digital signal indicating larger|<https://en.wikipedia.org/wiki/Comparator>
+AVR Micro controller development board (ATMEGA 8)|Control device which incorporates a microprocessor|<https://en.wikipedia.org/wiki/Microcontroller>
+CC 2500 Trans receiver (Radio Frequency module)|Consists of transmitter and reciever|<https://en.wikipedia.org/wiki/Transceiver>
+6 Potentiometers|Three terminal device with sliding or rotating contact acting as voltage divider|<https://en.wikipedia.org/wiki/Potentiometer>
+Woolen Gloves||
+Power Supplies|Supplies power|
 Step 2:Mounting Vibratory Motors on the glove
 A total of six vibration motors are used in the project. the vibration motors are placed on the five fingers and palm as shown in the figure.
 Step 3:Mounting Slot Sensors on the glove
@@ -40,7 +38,6 @@ Step 9:Software Implementation
 https://cdn.instructables.com/FTN/T3OH/I5J579OW/FTNT3OHI5J579OW.LARGE.jpg
 The Integrated Development Environment (IDE) used for the proposed system is AVR Studio for compiling and running the code on the ATmega8 development board. The conversion code for converting Braille to text and vice versa is written in Embedded C. The boot loader flashing tool used for burning the code on the development board is HID boot flash as shown in Figure. The HyperTerminal used for displaying the text is the FLASH MAGIC terminal with the help of which the RF module can transmit the text data in the form of its American Standard Code for Information Interchange (ASCII) values. This terminal displays the text to be read/written using the hand glove. This HyperTerminal is linked with Graphical User Interface which enables the user to link the text read/written to the internet.
 Figure shows the Graphical User Interface which is developed using MATLAB for reading as well as writing text online. This is linked to web pages and internet. The Graphical User Interface can also be made by using Code Composer Studio but using MATLAB is very easy and convenient.
-Step 9:
 
 
 
