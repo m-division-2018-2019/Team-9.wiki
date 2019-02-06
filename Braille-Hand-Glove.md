@@ -19,7 +19,8 @@ Power Supplies|Supplies power|
 Step 2:Mounting Vibratory Motors on the glove
 A total of six vibration motors are used in the project. the vibration motors are placed on the five fingers and palm as shown in the figure.
 Step 3:Mounting Slot Sensors on the glove
- https://cdn.instructables.com/F0H/A0HG/I5J577H5/F0HA0HGI5J577H5.LARGE.jpg
+![](https://cdn.instructables.com/F0H/A0HG/I5J577H5/F0HA0HGI5J577H5.LARGE.jpg)
+
 Place the slot sensors on the glove as shown in the figure.
 The circuit for slot sensors is as shown in the figure.
 Step 4:Connecting Vibration Motors to DRV117
@@ -32,11 +33,12 @@ We developed an ASCII to braille conversion algorithm which we fed in the contro
 Step 7: CC 2500 Trans Receiver (Radio Frequency Module)
 The CC 2500 Trans receiver module is used for transmitting data wirelessly from the PC to the hand glove and vice versa. This wireless module has a range of up to 100 meters. This makes the hand glove portable, comfortable to use and eliminates the use of unnecessary wires and cables for interfacing the hand glove to the PC. The module consists of two parts, one is the transmitter and the other is the receiver. Both the transmitter and the receiver can be interchanged. This module transmits characters in the form of its American Standard Code for Information Interchange (ASCII) values.
 Step 8:Power Supplies
-https://cdn.instructables.com/F1G/6TOL/I5J579ID/F1G6TOLI5J579ID.LARGE.jpg
+![](https://cdn.instructables.com/F1G/6TOL/I5J579ID/F1G6TOLI5J579ID.LARGE.jpg)
+
 Power supply used in the circuit is a 9V DC battery. The microcontroller development board requires an operating voltage of 3.3 Volts and other electronic circuits involving different ICs like the comparator IC and the motor driver IC require a voltage of about 5 Volts. Therefore, we have designed voltage regulator circuits using some passive components and special voltage regulator ICs.
 Figure shows the circuit diagram of a 5 Volt voltage regulator circuit. The IC used here is the LM7805 5 Volts, 3 pin voltage regulator. This is a low power, low cost IC.
 Step 9:Software Implementation
-https://cdn.instructables.com/FTN/T3OH/I5J579OW/FTNT3OHI5J579OW.LARGE.jpg
+![](https://cdn.instructables.com/FTN/T3OH/I5J579OW/FTNT3OHI5J579OW.LARGE.jpg)
 The Integrated Development Environment (IDE) used for the proposed system is AVR Studio for compiling and running the code on the ATmega8 development board. The conversion code for converting Braille to text and vice versa is written in Embedded C. The boot loader flashing tool used for burning the code on the development board is HID boot flash as shown in Figure. The HyperTerminal used for displaying the text is the FLASH MAGIC terminal with the help of which the RF module can transmit the text data in the form of its American Standard Code for Information Interchange (ASCII) values. This terminal displays the text to be read/written using the hand glove. This HyperTerminal is linked with Graphical User Interface which enables the user to link the text read/written to the internet.
 Figure shows the Graphical User Interface which is developed using MATLAB for reading as well as writing text online. This is linked to web pages and internet. The Graphical User Interface can also be made by using Code Composer Studio but using MATLAB is very easy and convenient.
 
