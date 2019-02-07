@@ -66,31 +66,31 @@ The blocks which perform Image Acquisition, enhancement, character segmentation,
  
 Figure 9 
 
-Adaptive Thresholding 
+## Adaptive Thresholding 
 
 It is a technique Used in Pi Tesseract, where in spatial and Luminous (i.e. the variations in the intensity of light) variations are taken into account 
 
 
 
-Connected Component Analysis 
+## Connected Component Analysis 
 
 It is an algorithmic application of Graph theory where subsets of connected components (i.e. the components with very high correlation) are uniquely labelled based on a given heuristic (i.e. a set of parameters). 
 
 
 
-Find Text Lines and Words 
+## Find Text Lines and Words 
 
 It finds various break points and page ends and words in a line. 
 
 
 
-Recognize Word Pass 1 
+## Recognize Word Pass 1 
 
 Out of the 2 passes to recognize the word, first pass detects the word in context. And passes it further to pass 2. 
 
 
 
-Recognize Word Pass 2 
+## Recognize Word Pass 2 
 
 This Pass confirms that the word recognized in pass 1 is indeed correct. That is it is used for confirmation purpose. 
 
@@ -141,35 +141,35 @@ Now, for grade 1 Braille the tokenized text will be matched with lookup table if
 # 4.C.TECHNIQUES INVOLVED IN THE PROCESSING OF THE IMAGE 
 
 
-Image acquisition 
+## Image acquisition 
 
 Acquiring the image in other terms is known as Image acquisition. We acquire our Image using Mag –Pi camera directly Interfaced with Raspberry Pi. 
 
 
-Image Enhancement 
+## Image Enhancement 
 
 This is improvement of digital image quality. Contrast adjustment is made by histogram acquisition. And it also increases the visibility of the Image.
  
-Filtering 
+## Filtering 
 
 The technique of median filtering is used in the filtering section. A median filter operates over a window by selecting the median intensity in the window in which it is supposed to operate. Median filter is an example of Non-linear filtering, it is often used to remove noise.
 
-Edge Detection 
+## Edge Detection 
 
 At first the edges in the image is determined with the help of edge detection methods, hence finding the boundaries. 
 
 
-Character Segmentation 
+## Character Segmentation 
 
 Partition of image into several components. Segmentation is an important part of any image recognition system, one extracts the objects for further processing such as description or recognition of a character. 
  
 
-Character Recognition 
+## Character Recognition 
 
 The captured feature extracted image is compared with the images early stored in the system for character recognition. 
 
 
-Separation of words 
+## Separation of words 
 
 Here the letters obtained are separated to words. We set a threshold value for space, if value obtained is greater than threshold value it is considered as letter else space and thus separation of words takes place. 
 
