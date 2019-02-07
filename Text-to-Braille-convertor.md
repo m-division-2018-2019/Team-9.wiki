@@ -49,7 +49,7 @@ converts it into Braille Text.
 
 # 2.B.BLOCK DIAGRAM 
 
- ![image](https://user-images.githubusercontent.com/47137918/52415789-03838c00-2b0e-11e9-99ed-73ee8e1d80ba.png)
+![image](https://user-images.githubusercontent.com/47137918/52416011-9c1a0c00-2b0e-11e9-9e4a-fb19910da44e.png)
  
 Figure 8 Design Flow 
 
