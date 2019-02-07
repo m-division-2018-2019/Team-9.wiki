@@ -124,7 +124,7 @@ Based on the information gathered through interaction with client,initial survey
 
 16.The code burned to the development board using boot loader flashing tool.
 
-17.How we supply power to machine and how can the voltage be regulated.
+17.DC Battery can be used to supply power to machine and regulated using some voltage regulator IC's.
 
 18.Hyperterminal used to display text if we want to in PC.
 
