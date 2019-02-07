@@ -79,20 +79,38 @@ Figure 10 Circuit diagram
 The circuit diagram shown above is implemented on eagle and this is not final, we may change it further according to our needs. The above circuit diagram is drawn in Eagle software. This diagram only contains six puch button switches, which we will be using in our project. Basic connection between switches and Raspberry Pi is given. Connection table is given below 
 Table 1 Connection Table 
 
+![image](https://user-images.githubusercontent.com/47137918/52413212-ec8d6b80-2b06-11e9-8116-472f4d65e126.png)
 
-4. A. IMPLEMENTING THE SYSTEM Suppose input sentence is Example1:  “I AM READING A BOOK FROM MORNING.” Now this sentence will be broken down into tokens by Pi Tesseract OCR, which will be letters as given below: I,A,M,R,E,A,D,I,N,G,A,B,O,O,K,F,R,O,M,M,O,R,N,I,N,G Now in grade 1 braille, all these characters will be matched from the lookup table which will be a part of our Database. 
-4. B. LOOK-UP TABLE Lookup tables are special table in which there are two columns, the first is for Braille and second is its representation in English alphabet. 
+
+4. A. IMPLEMENTING THE SYSTEM 
+
+Suppose input sentence is Example1:  “I AM READING A BOOK FROM MORNING.” Now this sentence will be broken down into tokens by Pi Tesseract OCR, which will be letters as given below: I,A,M,R,E,A,D,I,N,G,A,B,O,O,K,F,R,O,M,M,O,R,N,I,N,G Now in grade 1 braille, all these characters will be matched from the lookup table which will be a part of our Database. 
+4. B. LOOK-UP TABLE
+
+Lookup tables are special table in which there are two columns, the first is for Braille and second is its representation in English alphabet. 
 Table 2 Look-Up Table 
-CHARACTER SIGNAL A 1 B 1,2 C 1,4 D 1,4,5 E 1,5 F 1,2,4 G 1,2,4,  5 H 1,2,5 I 2,4 J 2,4,5 K 1,3 L 1,2,3 M 1,3,4 N 1,3,4,  5 O 1,3,5 P 1,2,3, 
-Kaustubh Bawdekar, Ankit Kumar and Rajkrishna Das 
-http://www.iaeme.com/IJECET/index.asp           60 editor@iaeme.com 
-CHARACTER SIGNAL  4 Q 1,2,3,  4,5 R 1,2,3,  5 S 2,3,4 T 2,3,4,  5 U 1,3,6 V 1,2,3,  6 W 2,4,5,  6 X 1,3,4,  6 Y 1,3,4,  5,6 Z 1,3,5,  6 Now, for grade 1 Braille the tokenized text will be matched with lookup table if any match exists, the corresponding signal will be sent according to values. 
+
+![image](https://user-images.githubusercontent.com/47137918/52413229-f8792d80-2b06-11e9-97c0-19d3a716ac9b.png)
+
+![image](https://user-images.githubusercontent.com/47137918/52413248-062eb300-2b07-11e9-976c-4baf588c5d27.png)
+
+
+Now, for grade 1 Braille the tokenized text will be matched with lookup table if any match exists, the corresponding signal will be sent according to values. 
 4.C. TECHNIQUES INVOLVED IN THE PROCESSING OF THE IMAGE 
-Image acquisition Acquiring the image in other terms is known as Image acquisition. We acquire our Image using Mag –Pi camera directly Interfaced with Raspberry Pi. 
-Image Enhancement This is improvement of digital image quality. Contrast adjustment is made by histogram acquisition. And it also increases the visibility of the Image. 
-Filtering The technique of median filtering is used in the filtering section. A median filter operates over a window by selecting the median intensity in the window in which it is supposed to operate. Median filter is an example of Non-linear filtering, it is often used to remove noise. . 
-Edge Detection At first the edges in the image is determined with the help of edge detection methods, hence finding the boundaries. 
-Character Segmentation Partition of image into several components. Segmentation is an important part of any image recognition system, one extracts the objects for further processing such as description or recognition of a character. 
+
+Image acquisition 
+Acquiring the image in other terms is known as Image acquisition. We acquire our Image using Mag –Pi camera directly Interfaced with Raspberry Pi. 
+Image Enhancement 
+This is improvement of digital image quality. Contrast adjustment is made by histogram acquisition. And it also increases the visibility of the Image.
+ 
+Filtering 
+The technique of median filtering is used in the filtering section. A median filter operates over a window by selecting the median intensity in the window in which it is supposed to operate. Median filter is an example of Non-linear filtering, it is often used to remove noise.
+
+Edge Detection 
+At first the edges in the image is determined with the help of edge detection methods, hence finding the boundaries. 
+
+Character Segmentation 
+Partition of image into several components. Segmentation is an important part of any image recognition system, one extracts the objects for further processing such as description or recognition of a character. 
  
  
 Text To Braille Converter 
