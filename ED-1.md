@@ -42,7 +42,7 @@ Visually impaired people
 |13.What can be used to pop as output and how can it be linked to the digital image through software interface?|
 |14.How can the data be transmitted without wires from image to processing system and then to machine?|
 |15.How can the processing take place and what device can be used?|
-|16.How can the code burned to the IDE.|
+|16.How can the code burned to the development board?|
 |17.How we supply power to machine and how can the voltage be regulated.|
 
 
@@ -92,23 +92,41 @@ Based on the information gathered through interaction with client,initial survey
 **Revised Problem Definition:"Design a device for the visually impaired from the age of 3 which should be safe,affordable and child friendly".Cost of the device should not exceed Rs 12000/- and its size equal to a child's hand."**
 
 **1.4 Establish functions**
-1.How to create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time?
-2.Where can we store features and how can we compare them with features of input?
-3.How can we allot the signal and output directed to the corresponding object in the database?
-4.How can the machine recognize the characters?
-5.How can the machine capture the text ,store it ,convert into digital image.
-6.How can the machine made to take variations in contrast ,colours and intensity of light into account?
-7.What algorithm may be used to convert ASCII(from text) to Braille language?
-8.How can the machine made to recheck that recognized text is correctly recognized or no?
-9.How can the text be broken into tokens?
-10.How can the machine filter ,enhance and break into segments the digital image generated?
-11.How can the edges recognize edges of page and spaces or gaps?
-12.Where can the recognized image be made to store?
-13.What can be used to pop as output and how can it be linked to the digital image through software interface?
-14.How can the data be transmitted without wires from image to processing system and then to machine?
-15.How can the processing take place and what device can be used?
-16.How can the code burned to the IDE.
+1.Create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time.
+
+2.Store features and compare them with features of input using Databases and PI Tesseract.
+
+3.Allot the signal and directed output to the corresponding object in the database using PI Tesseract which is is an optical Character Recognizer.
+
+4.Machine recognize the characters using PI Tesseract and converts into ASCII.
+
+5.Machine captures the text ,store it ,convert into digital image using camera(MAG-PI compatible with Raspberry PI MC interfaced) ,Database systems and Raspberry PI Microcontroller respectively.
+
+6.Machine made to take variations in contrast ,colours and intensity of light into account using PI Tesseract.
+
+7.Algorithm may be used to convert ASCII(from text) to Braille language is fed into microcontroller.
+
+8.Machine made to recheck that recognized text is correctly recognized or no using algorithmic application of graph theory fed in PI Tesseract.
+
+9.Text to be broken into tokens using PI Tesseract OCR.
+
+10.Machine filters ,enhances and breaks into segments the digital image generated using interface system having MAG-PI camera and Raspberry PI microcontroller.
+
+11.Machine recognizes edges of page and spaces or gaps using edge detection methods.
+
+12.Recognized image be made to store in database systems.
+
+13.GPIO pins with push button switches(6 in no.) can be used to pop as output and can  be linked to the digital image through software interface with the help of microcontroller.
+
+14.Data can be transmitted without wires from image to processing system and then to machine through Trans-reciever(radio frequency module).
+
+15.Processing can take place with help of microcontroller and PC can be used.
+
+16.The code burned to the development board using boot loader flashing tool.
+
 17.How we supply power to machine and how can the voltage be regulated.
+
+18.Hyperterminal used to display text if we want to in PC.
 
 Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 12000/- 
 
