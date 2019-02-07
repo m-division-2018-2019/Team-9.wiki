@@ -52,7 +52,7 @@ Visually impaired people
 |----|----|
 |1.The Braille generator should be easily carried by the people.|The device should be portable|
 |2.A child starts identifying alphabets,numbers and colours beginning from 3 years|The device is most suitable from the age of 3|
-|3.Based on the cost of competing products in the market|Cost of the device should lie in the range of Rs 10,000 to Rs 12000|
+|3.Based on the cost of competing products in the market|Cost of the device should lie in the range of Rs 5,000 to Rs 6000|
 |4.Child has tendency to take the attractive and colorful things to mouth|Material used should be non toxic and should not have sharp edges|
 |5.Power saving|Materials such as solar panels can be used|
 
@@ -89,7 +89,7 @@ Based on the information gathered through interaction with client,initial survey
 1.Cost of the device should not exceed Rs 12000/-
 2.It should fit in a child's hand.
 
-**Revised Problem Definition:"Design a device for the visually impaired from the age of 3 which should be safe,affordable and child friendly".Cost of the device should not exceed Rs 12000/- and its size equal to a child's hand."**
+**Revised Problem Definition:"Design a device for the visually impaired from the age of 3 which should be safe,affordable and child friendly".Cost of the device should not exceed Rs 6000/- and its size equal to a child's hand."**
 
 **1.4 Establish functions**
 1.Create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time.
@@ -128,5 +128,5 @@ Based on the information gathered through interaction with client,initial survey
 
 18.Hyperterminal used to display text if we want to in PC.
 
-Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 12000/- 
+Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 6000/- 
 
