@@ -16,7 +16,7 @@ Visually impaired people
 |5.What measures are to be taken to increase access on text which is not readily available in electronic form-manuals,brochures,receipts,class handouts and more?|
 |6.What can we do to increase competition and innovation and lower prices in the braille technology market?|
 |7.How can the device help to increase both likelihood of being employed and an overall higher earning potential for the blind and visually impaired?|
-|8.What is the maximum weight that the device can be?||Identify constraints|
+|8.What is the maximum weight that the device can be?|Identify constraints|
 |9.In what duration do you want the product?|
 |10.What shape and materials can the device be made of?|
 |What can be the size of the device?|
