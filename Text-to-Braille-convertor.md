@@ -1,6 +1,6 @@
-# ![](https://i.ytimg.com/vi/v1g8lJbK9u4/hqdefault.jpg)
+![](https://i.ytimg.com/vi/v1g8lJbK9u4/hqdefault.jpg)
 
-#Introduction
+INTRODUCTION
 
 Louis Braille (4 January 1809 – 6 January 1852) was a French educator and an inventor of a system of
 reading and writing for use by the visually impaired, his system remains known worldwide simply as
