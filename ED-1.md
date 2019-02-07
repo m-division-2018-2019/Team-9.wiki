@@ -35,7 +35,9 @@ Visually impaired people
 **1.1 List of design objectives**
 a.Device must be made safe(use of non toxic material,no sharp edges).
 b.Device must be affordable(less initial cost,low maintenance).
-c.Device should be child friendly(easy to use,easy to carry).
+c.Device should be user friendly for all age group.
+d.Device should be portable.
+
 
 **1.2 Prioritize the identified design objectives**
 
