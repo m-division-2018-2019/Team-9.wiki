@@ -29,12 +29,17 @@ Visually impaired people
 |14.How can the machine recognise the characters?|
 |15.How can the machine capture the text ,store it ,convert into digital image.|
 |17.How can the machine made to take variations in contrast ,colours and intensity of light into account?|
-|18.What algorithm may be used to convert text to Braille language?|
+|18.What algorithm may be used to convert ASCII(from text) to Braille language?|
 |19.How can the machine made to recheck that recognised text is correctly recognised or no?|
 |20.How can the text be broken into tokens?|
 |21.How can the machine filter ,enhance and break into segments the digital image generated?|
 |22.How can the edges recognise edges of page and spaces or gaps?|
 |23.Where can the recognised image be made to store?|
+|24.What can be used to pop as output and how can it be linked to the digital image through software interface?|
+|25.How can the data be wirelessly transmitted from image to processing system and then to machine?|
+|26.How can the processing take place and what device can be used?|
+|27.How can the code burned to the IDE.|
+|28.How we supply power to machine and how can the voltage be regulated.|
 |Observation and from Lit.Survey|Requirements|
 |----|----|
 |1.Based on the size of other braille generators and the size that a person can easily carry|The device's total weight should not exceed the size of an child's hand|
