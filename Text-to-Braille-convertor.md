@@ -67,23 +67,19 @@ Recognize Word Pass 2 This Pass confirms that the word recognized in pass 1 is i
 |1|Camera|The camera used in this project is a high resolution camera that usually suits our need (MAG PI – Compatible with Raspberry Pi). A webcam will also work with our project, but for better quality and better results, we will be using high resolution camera. MAG-PI is the camera that we are using in our project.|<https://www.raspberrypi.org/products/camera-module-v2/>|
 |2|Raspberry Pi|Raspberry Pi is a very widely used Micro-Controller , especially for Image Processing Purposes, As it makes the task very easy|<https://www.raspberrypi.org/>|
 |3|Push Button Switches|These are used to pop up the Braille script that we are going to output. In all there are 6 such switches|<https://en.wikipedia.org/wiki/Push-button> 
-3. SYSTEM DESIGN IN EAGLE Given below is circuit diagram of our system: 
+3. SYSTEM DESIGN IN EAGLE
+Given below is circuit diagram of our system: 
  
  
- 
- 
- 
- 
- 
- 
+ ![image](https://user-images.githubusercontent.com/47137918/52412809-d9c66700-2b05-11e9-97df-17c39f7a4c33.png)
  
  
 Figure 10 Circuit diagram 
-Text To Braille Converter 
-http://www.iaeme.com/IJECET/index.asp       59 editor@iaeme.com 
+
 The circuit diagram shown above is implemented on eagle and this is not final, we may change it further according to our needs. The above circuit diagram is drawn in Eagle software. This diagram only contains six puch button switches, which we will be using in our project. Basic connection between switches and Raspberry Pi is given. Connection table is given below 
 Table 1 Connection Table 
-SWITCH NO. GPIO PIN NO. SWITCH 1 GPIO2 SWITCH 2 GPIO3 SWITCH 3 GPIO4 SWITCH 4 GPIO10 SWITCH 5 GPIO9 SWITCH 6 GPIO11 
+
+
 4. A. IMPLEMENTING THE SYSTEM Suppose input sentence is Example1:  “I AM READING A BOOK FROM MORNING.” Now this sentence will be broken down into tokens by Pi Tesseract OCR, which will be letters as given below: I,A,M,R,E,A,D,I,N,G,A,B,O,O,K,F,R,O,M,M,O,R,N,I,N,G Now in grade 1 braille, all these characters will be matched from the lookup table which will be a part of our Database. 
 4. B. LOOK-UP TABLE Lookup tables are special table in which there are two columns, the first is for Braille and second is its representation in English alphabet. 
 Table 2 Look-Up Table 
