@@ -2,7 +2,6 @@
 
 Introduction
 
-
 Louis Braille (4 January 1809 – 6 January 1852) was a French educator and an inventor of a system of
 reading and writing for use by the visually impaired, his system remains known worldwide simply as
 Braille.
@@ -17,8 +16,9 @@ a diameter of 1.8 mm. This project presents a solution to such a problem, making
 unsighted person easy.
 As all textbooks will not be available in Braille script as well as Audio recordings of all textbooks are
 not available. We will take the image of content in the textbook and it will be reproduced as Braille script for persons who are blind.
-1. C. SCOPE
 
+
+1. C. SCOPE
 
 The scope of this project can be as
 follows:
@@ -34,7 +34,10 @@ further for other languages will not be a big problem.
 Coming up next is converting this project directly to speech. Some readers or researchers may believe
 that converting directly to speech is better option for visually challenged people. We think that the pleasure
 a person receives in reading a novel or a book cannot be compared to merely listening it.
+
+
 2. A. SYSTEM SHEMATIC
+
 Figure 7
 Below Flowchart shows the block schematic of our project. It shows that the raw text is captured by the
 camera. The camera then sends the Captured Image to the micro-Controller (Raspberry Pi) Which in turn
@@ -55,7 +58,6 @@ The blocks which perform Image Acquisition, enhancement, character segmentation,
 2. C. HOW OPTICAL CHARACTER RECOGNITION IS DONE? 
  
  
- 
  ![image](https://user-images.githubusercontent.com/47137918/52412243-3032a600-2b04-11e9-8193-c6632b0ecfc8.png)
  
  
@@ -63,30 +65,25 @@ Figure 9
 
 Adaptive Thresholding 
 
-
 It is a technique Used in Pi Tesseract, where in spatial and Luminous (i.e. the variations in the intensity of light) variations are taken into account 
 
 
 Connected Component Analysis 
-
 
 It is an algorithmic application of Graph theory where subsets of connected components (i.e. the components with very high correlation) are uniquely labelled based on a given heuristic (i.e. a set of parameters). 
 
 
 Find Text Lines and Words 
 
-
 It finds various break points and page ends and words in a line. 
 
 
 Recognize Word Pass 1 
 
-
 Out of the 2 passes to recognize the word, first pass detects the word in context. And passes it further to pass 2. 
 
 
 Recognize Word Pass 2 
-
 
 This Pass confirms that the word recognized in pass 1 is indeed correct. That is it is used for confirmation purpose. 
 
@@ -99,7 +96,6 @@ This Pass confirms that the word recognized in pass 1 is indeed correct. That is
 |2|Raspberry Pi|Raspberry Pi is a very widely used Micro-Controller , especially for Image Processing Purposes, As it makes the task very easy|<https://www.raspberrypi.org/>|
 |3|Push Button Switches|These are used to pop up the Braille script that we are going to output. In all there are 6 such switches|<https://en.wikipedia.org/wiki/Push-button> 
 3. SYSTEM DESIGN IN EAGLE
-
 
 Given below is circuit diagram of our system: 
  
@@ -118,10 +114,8 @@ Table 1 Connection Table
 
 4. A. IMPLEMENTING THE SYSTEM 
 
-
 Suppose input sentence is Example1:  “I AM READING A BOOK FROM MORNING.” Now this sentence will be broken down into tokens by Pi Tesseract OCR, which will be letters as given below: I,A,M,R,E,A,D,I,N,G,A,B,O,O,K,F,R,O,M,M,O,R,N,I,N,G Now in grade 1 braille, all these characters will be matched from the lookup table which will be a part of our Database. 
 4. B. LOOK-UP TABLE
-
 
 Lookup tables are special table in which there are two columns, the first is for Braille and second is its representation in English alphabet. 
 Table 2 Look-Up Table 
@@ -133,16 +127,21 @@ Table 2 Look-Up Table
 
 
 Now, for grade 1 Braille the tokenized text will be matched with lookup table if any match exists, the corresponding signal will be sent according to values. 
+
+
 4.C. TECHNIQUES INVOLVED IN THE PROCESSING OF THE IMAGE 
 
 
 Image acquisition 
+
 Acquiring the image in other terms is known as Image acquisition. We acquire our Image using Mag –Pi camera directly Interfaced with Raspberry Pi. 
+
+
 Image Enhancement 
+
 This is improvement of digital image quality. Contrast adjustment is made by histogram acquisition. And it also increases the visibility of the Image.
  
 Filtering 
-
 
 The technique of median filtering is used in the filtering section. A median filter operates over a window by selecting the median intensity in the window in which it is supposed to operate. Median filter is an example of Non-linear filtering, it is often used to remove noise.
 
@@ -150,13 +149,16 @@ Edge Detection
 
 At first the edges in the image is determined with the help of edge detection methods, hence finding the boundaries. 
 
+
 Character Segmentation 
 
 Partition of image into several components. Segmentation is an important part of any image recognition system, one extracts the objects for further processing such as description or recognition of a character. 
  
+
 Character Recognition 
 
 The captured feature extracted image is compared with the images early stored in the system for character recognition. 
+
 
 Separation of words 
 
