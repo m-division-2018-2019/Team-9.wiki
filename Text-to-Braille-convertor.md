@@ -112,9 +112,12 @@ At first the edges in the image is determined with the help of edge detection me
 Character Segmentation 
 Partition of image into several components. Segmentation is an important part of any image recognition system, one extracts the objects for further processing such as description or recognition of a character. 
  
- 
-Text To Braille Converter 
-http://www.iaeme.com/IJECET/index.asp       61 editor@iaeme.com 
-Character Recognition The captured feature extracted image is compared with the images early stored in the system for character recognition. 
-Separation of words Here the letters obtained are separated to words. We set a threshold value for space, if value obtained is greater than threshold value it is considered as letter else space and thus separation of words takes place. 
-5. CONCLUSION Thus we have successfully created a Low Cost Text to Braille Converter. We’ve also added an added functionality of Text to Audio to help the visually impaired in reading books, or listening to them directly.
+Character Recognition 
+The captured feature extracted image is compared with the images early stored in the system for character recognition. 
+
+Separation of words 
+Here the letters obtained are separated to words. We set a threshold value for space, if value obtained is greater than threshold value it is considered as letter else space and thus separation of words takes place. 
+
+5. CONCLUSION 
+
+Thus we have successfully created a Low Cost Text to Braille Converter. We’ve also added an added functionality of Text to Audio to help the visually impaired in reading books, or listening to them directly.
