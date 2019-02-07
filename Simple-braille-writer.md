@@ -7,9 +7,6 @@ Introduction
     The spectral analysis of speech is an important theoretical and practical component of this introductory material.Then this is followed by sections that examine the three technologies , speech-to-text ,text-to-speech and braille conversion in detail.These sections describe the technological principles used and the equipment and applications that follow . The section on braille conversion  has additional material on more specialized braille application like braille refreshable dispalys , reading machines and access to telecommunication devices.
 
 
-
-
-
 column 1|column 2|column 3
 --------|--------|--------
 component|mechanism|link
@@ -24,7 +21,7 @@ CD drive stepper motor slider linear guide micro|A stepper drive is the driver c
 
  
 
-Working
+Making of project
 
 
 
@@ -34,4 +31,32 @@ Now when the nob rotates anti-clockwise 180, the refill will be pulled out and w
 Attach the signal pin to pin number 8 in Arduino nano.
 Upload the code of basic Move 2 in your Arduino nano and open the serial monitor and use "n" and test your circuit.
 You can use series of n command too, and check if it is working or not.
-Increase decrease rotation angle to get desire motion.
+Increase decrease rotation angle to get desire motion.Remove the injection syringe rubber.
+Cut the plastic gear to circle.
+Put it in the rubber and apply some glue.
+Attach it the servo and secure it with glue.
+Create another one like above.
+Attach the signal pin to pin number 9 and 10 in Arduino nano.
+Upload the code of basicMove2 in your Arduino nano and open serial monitor and use "p" and test your circuit.
+You can use series of pppppppppp command too, and check if it is working or not.
+Increase decrease rotation angle to get desired speed.
+Try to adjust the speed by changing the potentiometer which is present inside the servo.
+Make the rotation in same direction and speed (this is the most important and tedious work).The circuit configuration should be made.It will help you to send voice command using the Arduino Voice Control.
+You can search for "Arduino Bluetooth module hc-05" in google you will get cool examples.Assemble all the parts to complete the project.
+
+
+      Open Brallie.ino file, open the serial monitor of Arduino IDE.
+Put the paper under the rolling paper motor.
+Send some space i.e (" ") in the command and click enter.
+Paper will slide inside.
+Do it till it crosses the writer's head.
+Then you can send your command in the monitor, the actual text.
+Open you Bluetooth app and connect to Bluetooth and send voice command.
+flip the paper to see the braille language.
+I tried few words like hi, hello and welcome you can see the sample output paper.
+You can change below parameters in the code to get the results specific to you.
+Gap between braille columns : int steps = 30;
+Line gap between braille first two dots to next two dots rows : int paperLine = 250;
+Speed of linear slider : int stepperDelay = 500;
+Speed of writer head : int servodelay = 500;
+Number of character per line : int n = 10;
