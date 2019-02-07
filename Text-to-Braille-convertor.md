@@ -18,7 +18,7 @@ As all textbooks will not be available in Braille script as well as Audio record
 not available. We will take the image of content in the textbook and it will be reproduced as Braille script for persons who are blind.
 
 
-1. C. SCOPE
+1.C. SCOPE
 
 The scope of this project can be as
 follows:
@@ -36,9 +36,8 @@ that converting directly to speech is better option for visually challenged peop
 a person receives in reading a novel or a book cannot be compared to merely listening it.
 
 
-2. A. SYSTEM SHEMATIC
+2.A.SYSTEM SHEMATIC
 
-Figure 7
 Below Flowchart shows the block schematic of our project. It shows that the raw text is captured by the
 camera. The camera then sends the Captured Image to the micro-Controller (Raspberry Pi) Which in turn
 converts it into Braille Text.
@@ -57,6 +56,7 @@ Figure 8 Design Flow
 
 The blocks which perform Image Acquisition, enhancement, character segmentation, Edge detection, filtering etc and the comparison with the database to finally recognize the character optically is done by Pi Tesseract.
 
+
  
 2. C. HOW OPTICAL CHARACTER RECOGNITION IS DONE? 
  
@@ -71,9 +71,11 @@ Adaptive Thresholding
 It is a technique Used in Pi Tesseract, where in spatial and Luminous (i.e. the variations in the intensity of light) variations are taken into account 
 
 
+
 Connected Component Analysis 
 
 It is an algorithmic application of Graph theory where subsets of connected components (i.e. the components with very high correlation) are uniquely labelled based on a given heuristic (i.e. a set of parameters). 
+
 
 
 Find Text Lines and Words 
@@ -81,14 +83,17 @@ Find Text Lines and Words
 It finds various break points and page ends and words in a line. 
 
 
+
 Recognize Word Pass 1 
 
 Out of the 2 passes to recognize the word, first pass detects the word in context. And passes it further to pass 2. 
 
 
+
 Recognize Word Pass 2 
 
 This Pass confirms that the word recognized in pass 1 is indeed correct. That is it is used for confirmation purpose. 
+
 
 
 2. D. COMPONENTS AND SPECIFICATIONS 
