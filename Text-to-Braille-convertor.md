@@ -47,7 +47,7 @@ converts it into Braille Text.
 
 
 
-2. B. BLOCK DIAGRAM 
+2.B.BLOCK DIAGRAM 
 
  
  ![image](https://user-images.githubusercontent.com/47137918/52412002-83582900-2b03-11e9-939d-fb2d499a55b5.png)
@@ -58,7 +58,7 @@ The blocks which perform Image Acquisition, enhancement, character segmentation,
 
 
  
-2. C. HOW OPTICAL CHARACTER RECOGNITION IS DONE? 
+2.C.HOW OPTICAL CHARACTER RECOGNITION IS DONE? 
  
  
  ![image](https://user-images.githubusercontent.com/47137918/52412243-3032a600-2b04-11e9-8193-c6632b0ecfc8.png)
@@ -120,10 +120,11 @@ Table 1 Connection Table
 ![image](https://user-images.githubusercontent.com/47137918/52413212-ec8d6b80-2b06-11e9-8116-472f4d65e126.png)
 
 
-4. A. IMPLEMENTING THE SYSTEM 
+4.A.IMPLEMENTING THE SYSTEM 
 
 Suppose input sentence is Example1:  “I AM READING A BOOK FROM MORNING.” Now this sentence will be broken down into tokens by Pi Tesseract OCR, which will be letters as given below: I,A,M,R,E,A,D,I,N,G,A,B,O,O,K,F,R,O,M,M,O,R,N,I,N,G Now in grade 1 braille, all these characters will be matched from the lookup table which will be a part of our Database. 
-4. B. LOOK-UP TABLE
+
+4.B.LOOK-UP TABLE
 
 Lookup tables are special table in which there are two columns, the first is for Braille and second is its representation in English alphabet. 
 Table 2 Look-Up Table 
@@ -137,7 +138,7 @@ Table 2 Look-Up Table
 Now, for grade 1 Braille the tokenized text will be matched with lookup table if any match exists, the corresponding signal will be sent according to values. 
 
 
-4.C. TECHNIQUES INVOLVED IN THE PROCESSING OF THE IMAGE 
+4.C.TECHNIQUES INVOLVED IN THE PROCESSING OF THE IMAGE 
 
 
 Image acquisition 
