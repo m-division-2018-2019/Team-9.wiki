@@ -24,10 +24,17 @@ Visually impaired people
 |10.What shape and materials can the device be made of?|
 |What can be the size of the device?|
 |11.How to create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time?|Establish functions?|
-|12.How can we connect the device to mobile devices and computers?|
-|13.How should the device interact with the visually impaired?|
-|14.What learning is expected for the blind?|
-
+|12.Where can we store features and how can we compare them with features of input?|
+|13.How can we allot the signal and output directed to the corresponding object in the database?|
+|14.How can the machine recognise the characters?|
+|15.How can the machine capture the text ,store it ,convert into digital image.|
+|17.How can the machine made to take variations in contrast ,colours and intensity of light into account?|
+|18.What algorithm may be used to convert text to Braille language?|
+|19.How can the machine made to recheck that recognised text is correctly recognised or no?|
+|20.How can the text be broken into tokens?|
+|21.How can the machine filter ,enhance and break into segments the digital image generated?|
+|22.How can the edges recognise edges of page and spaces or gaps?|
+|23.Where can the recognised image be made to store?|
 |Observation and from Lit.Survey|Requirements|
 |----|----|
 |1.Based on the size of other braille generators and the size that a person can easily carry|The device's total weight should not exceed the size of an child's hand|
