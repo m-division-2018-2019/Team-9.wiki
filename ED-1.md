@@ -26,7 +26,8 @@ Visually impaired people
 |5.The budget should not exceed |
 |6.How can we make the device rechargeable?|
 |7.How can we make use of solar panels in the device which is used to generate a portion of the total power in order to reduce the dependency on other power sources and as well as lower the bill?|
-|1.How to create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time?|Establish functions?|
+|Establish functions?|
+|1.How to create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time?
 |2.Where can we store features and how can we compare them with features of input?|
 |3.How can we allot the signal and output directed to the corresponding object in the database?|
 |4.How can the machine recognize the characters?|
@@ -91,9 +92,23 @@ Based on the information gathered through interaction with client,initial survey
 **Revised Problem Definition:"Design a device for the visually impaired from the age of 3 which should be safe,affordable and child friendly".Cost of the device should not exceed Rs 12000/- and its size equal to a child's hand."**
 
 **1.4 Establish functions**
-1.Device should scan text and convert it to braille in real time
-2.Device should accept text from the visually challenged and communicate the braille result of text to the visually challenged.
-3.Connected to mobile devices and computer.
+1.How to create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time?
+2.Where can we store features and how can we compare them with features of input?
+3.How can we allot the signal and output directed to the corresponding object in the database?
+4.How can the machine recognize the characters?
+5.How can the machine capture the text ,store it ,convert into digital image.
+6.How can the machine made to take variations in contrast ,colours and intensity of light into account?
+7.What algorithm may be used to convert ASCII(from text) to Braille language?
+8.How can the machine made to recheck that recognized text is correctly recognized or no?
+9.How can the text be broken into tokens?
+10.How can the machine filter ,enhance and break into segments the digital image generated?
+11.How can the edges recognize edges of page and spaces or gaps?
+12.Where can the recognized image be made to store?
+13.What can be used to pop as output and how can it be linked to the digital image through software interface?
+14.How can the data be transmitted without wires from image to processing system and then to machine?
+15.How can the processing take place and what device can be used?
+16.How can the code burned to the IDE.
+17.How we supply power to machine and how can the voltage be regulated.
 
 Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 12000/- 
 
