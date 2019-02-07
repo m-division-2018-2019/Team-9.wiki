@@ -1,7 +1,8 @@
 ![](https://cdn.instructables.com/F39/IFWK/I5J57AD6/F39IFWKI5J57AD6.RECT2100.jpg)
 ![](https://cdn.instructables.com/FOA/4JRI/I50XEDUU/FOA4JRII50XEDUU.MEDIUM.jpg)
 
-Step 1:List of Components
+## Step 1:List of Components
+
 
 ![](https://cdn.instructables.com/FWB/X67R/I5J574G3/FWBX67RI5J574G3.LARGE.jpg)
 
@@ -17,30 +18,38 @@ CC 2500 Trans receiver (Radio Frequency module)|Consists of transmitter and reci
 Woolen Gloves||
 Power Supplies|Supplies power||
 
-Step 2:Mounting Vibratory Motors on the glove
+## Step 2:Mounting Vibratory Motors on the glove
+
 A total of six vibration motors are used in the project. the vibration motors are placed on the five fingers and palm as shown in the figure.
-Step 3:Mounting Slot Sensors on the glove
+
+## Step 3:Mounting Slot Sensors on the glove
 
 ![](https://cdn.instructables.com/F0H/A0HG/I5J577H5/F0HA0HGI5J577H5.LARGE.jpg)
 
 Place the slot sensors on the glove as shown in the figure.
 The circuit for slot sensors is as shown in the figure.
-Step 4:Connecting Vibration Motors to DRV117
+
+## Step 4:Connecting Vibration Motors to DRV117
 All the vibration motors are connected to the vibration motor driver IC DRV1117 for voltage conversion.
-Step 5: Connecting Slot Sensors to Comparator IC
+
+## Step 5: Connecting Slot Sensors to Comparator IC
 The output of the slot sensors is analog hence to digitize the output we connect it to comparator IC LM324. We use 6 variable potentiometers in a voltage divider circuit.
-Step 6: Atmega 8 Microcontroller Development Board
+
+## Step 6: Atmega 8 Microcontroller Development Board
 We use an atmega 8 development board for processing .
 We developed an ASCII to braille conversion algorithm which we fed in the controller, vice versa we also developed a braille to ASCII conversion algorithm. Therefore effective two way communication can be established.
-Step 7: CC 2500 Trans Receiver (Radio Frequency Module)
+
+## Step 7: CC 2500 Trans Receiver (Radio Frequency Module)
 The CC 2500 Trans receiver module is used for transmitting data wirelessly from the PC to the hand glove and vice versa. This wireless module has a range of up to 100 meters. This makes the hand glove portable, comfortable to use and eliminates the use of unnecessary wires and cables for interfacing the hand glove to the PC. The module consists of two parts, one is the transmitter and the other is the receiver. Both the transmitter and the receiver can be interchanged. This module transmits characters in the form of its American Standard Code for Information Interchange (ASCII) values.
-Step 8:Power Supplies
+
+## Step 8:Power Supplies
 
 ![](https://cdn.instructables.com/F1G/6TOL/I5J579ID/F1G6TOLI5J579ID.LARGE.jpg)
 
 Power supply used in the circuit is a 9V DC battery. The microcontroller development board requires an operating voltage of 3.3 Volts and other electronic circuits involving different ICs like the comparator IC and the motor driver IC require a voltage of about 5 Volts. Therefore, we have designed voltage regulator circuits using some passive components and special voltage regulator ICs.
 Figure shows the circuit diagram of a 5 Volt voltage regulator circuit. The IC used here is the LM7805 5 Volts, 3 pin voltage regulator. This is a low power, low cost IC.
-Step 9:Software Implementation
+
+## Step 9:Software Implementation
 
 ![](https://cdn.instructables.com/FTN/T3OH/I5J579OW/FTNT3OHI5J579OW.LARGE.jpg)
 
