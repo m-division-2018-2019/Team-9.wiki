@@ -47,14 +47,17 @@ converts it into Braille Text.
 ![image](https://user-images.githubusercontent.com/47137918/52414303-ecdb3600-2b09-11e9-97a4-1de95bd1fb83.png)
 
 
+
 2. B. BLOCK DIAGRAM 
- 
+
  
  ![image](https://user-images.githubusercontent.com/47137918/52412002-83582900-2b03-11e9-939d-fb2d499a55b5.png)
  
 Figure 8 Design Flow 
 
-The blocks which perform Image Acquisition, enhancement, character segmentation, Edge detection, filtering etc and the comparison with the database to finally recognize the character optically is done by Pi Tesseract 
+The blocks which perform Image Acquisition, enhancement, character segmentation, Edge detection, filtering etc and the comparison with the database to finally recognize the character optically is done by Pi Tesseract.
+
+ 
 2. C. HOW OPTICAL CHARACTER RECOGNITION IS DONE? 
  
  
