@@ -120,7 +120,7 @@ Based on the information gathered through interaction with client,initial survey
 
 14.Data can be transmitted without wires from image to processing system and then to machine through Trans-reciever(radio frequency module).
 
-15.Processing can take place with help of microcontroller and PC can be used.
+15.Processing can take place with help of microcontroller.
 
 16.The code burned to the development board using boot loader flashing tool.
 
