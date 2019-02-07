@@ -1,6 +1,6 @@
-![](https://i.ytimg.com/vi/v1g8lJbK9u4/hqdefault.jpg)
+# ![](https://i.ytimg.com/vi/v1g8lJbK9u4/hqdefault.jpg)
 
-Introduction
+#Introduction
 
 Louis Braille (4 January 1809 – 6 January 1852) was a French educator and an inventor of a system of
 reading and writing for use by the visually impaired, his system remains known worldwide simply as
@@ -18,7 +18,7 @@ As all textbooks will not be available in Braille script as well as Audio record
 not available. We will take the image of content in the textbook and it will be reproduced as Braille script for persons who are blind.
 
 
-1.C. SCOPE
+1.SCOPE
 
 The scope of this project can be as
 follows:
