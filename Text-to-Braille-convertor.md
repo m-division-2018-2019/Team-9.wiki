@@ -1,6 +1,6 @@
 ![](https://i.ytimg.com/vi/v1g8lJbK9u4/hqdefault.jpg)
 
-INTRODUCTION
+# INTRODUCTION
 
 Louis Braille (4 January 1809 – 6 January 1852) was a French educator and an inventor of a system of
 reading and writing for use by the visually impaired, his system remains known worldwide simply as
@@ -18,7 +18,7 @@ As all textbooks will not be available in Braille script as well as Audio record
 not available. We will take the image of content in the textbook and it will be reproduced as Braille script for persons who are blind.
 
 
-1.SCOPE
+# 1.SCOPE
 
 The scope of this project can be as
 follows:
@@ -36,7 +36,7 @@ that converting directly to speech is better option for visually challenged peop
 a person receives in reading a novel or a book cannot be compared to merely listening it.
 
 
-2.A.SYSTEM SHEMATIC
+# 2.A.SYSTEM SHEMATIC
 
 Below Flowchart shows the block schematic of our project. It shows that the raw text is captured by the
 camera. The camera then sends the Captured Image to the micro-Controller (Raspberry Pi) Which in turn
@@ -47,7 +47,7 @@ converts it into Braille Text.
 
 
 
-2.B.BLOCK DIAGRAM 
+# 2.B.BLOCK DIAGRAM 
 
  
  ![image](https://user-images.githubusercontent.com/47137918/52412002-83582900-2b03-11e9-939d-fb2d499a55b5.png)
@@ -58,7 +58,7 @@ The blocks which perform Image Acquisition, enhancement, character segmentation,
 
 
  
-2.C.HOW OPTICAL CHARACTER RECOGNITION IS DONE? 
+# 2.C.HOW OPTICAL CHARACTER RECOGNITION IS DONE? 
  
  
  ![image](https://user-images.githubusercontent.com/47137918/52412243-3032a600-2b04-11e9-8193-c6632b0ecfc8.png)
@@ -96,14 +96,14 @@ This Pass confirms that the word recognized in pass 1 is indeed correct. That is
 
 
 
-2. D. COMPONENTS AND SPECIFICATIONS 
+# 2.D.COMPONENTS AND SPECIFICATIONS 
 
 |Sl.no.|Components|Function|Link|
 |-|-|-|-|
 |1|Camera|The camera used in this project is a high resolution camera that usually suits our need (MAG PI – Compatible with Raspberry Pi). A webcam will also work with our project, but for better quality and better results, we will be using high resolution camera. MAG-PI is the camera that we are using in our project.|<https://www.raspberrypi.org/products/camera-module-v2/>|
 |2|Raspberry Pi|Raspberry Pi is a very widely used Micro-Controller , especially for Image Processing Purposes, As it makes the task very easy|<https://www.raspberrypi.org/>|
 |3|Push Button Switches|These are used to pop up the Braille script that we are going to output. In all there are 6 such switches|<https://en.wikipedia.org/wiki/Push-button> 
-3. SYSTEM DESIGN IN EAGLE
+# 3.SYSTEM DESIGN IN EAGLE
 
 Given below is circuit diagram of our system: 
  
@@ -120,11 +120,11 @@ Table 1 Connection Table
 ![image](https://user-images.githubusercontent.com/47137918/52413212-ec8d6b80-2b06-11e9-8116-472f4d65e126.png)
 
 
-4.A.IMPLEMENTING THE SYSTEM 
+# 4.A.IMPLEMENTING THE SYSTEM 
 
 Suppose input sentence is Example1:  “I AM READING A BOOK FROM MORNING.” Now this sentence will be broken down into tokens by Pi Tesseract OCR, which will be letters as given below: I,A,M,R,E,A,D,I,N,G,A,B,O,O,K,F,R,O,M,M,O,R,N,I,N,G Now in grade 1 braille, all these characters will be matched from the lookup table which will be a part of our Database. 
 
-4.B.LOOK-UP TABLE
+# 4.B.LOOK-UP TABLE
 
 Lookup tables are special table in which there are two columns, the first is for Braille and second is its representation in English alphabet. 
 Table 2 Look-Up Table 
@@ -138,7 +138,7 @@ Table 2 Look-Up Table
 Now, for grade 1 Braille the tokenized text will be matched with lookup table if any match exists, the corresponding signal will be sent according to values. 
 
 
-4.C.TECHNIQUES INVOLVED IN THE PROCESSING OF THE IMAGE 
+# 4.C.TECHNIQUES INVOLVED IN THE PROCESSING OF THE IMAGE 
 
 
 Image acquisition 
@@ -173,6 +173,6 @@ Separation of words
 
 Here the letters obtained are separated to words. We set a threshold value for space, if value obtained is greater than threshold value it is considered as letter else space and thus separation of words takes place. 
 
-5. CONCLUSION 
+# 5.CONCLUSION 
 
 Thus we have successfully created a Low Cost Text to Braille Converter. We’ve also added an added functionality of Text to Audio to help the visually impaired in reading books, or listening to them directly.
