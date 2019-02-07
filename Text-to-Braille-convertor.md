@@ -41,6 +41,7 @@ camera. The camera then sends the Captured Image to the micro-Controller (Raspbe
 converts it into Braille Text.
 
 
+![image](https://user-images.githubusercontent.com/47137918/52414303-ecdb3600-2b09-11e9-97a4-1de95bd1fb83.png)
 
 
 2. B. BLOCK DIAGRAM 
@@ -64,14 +65,20 @@ Adaptive Thresholding
 
 
 It is a technique Used in Pi Tesseract, where in spatial and Luminous (i.e. the variations in the intensity of light) variations are taken into account 
+
+
 Connected Component Analysis 
 
 
 It is an algorithmic application of Graph theory where subsets of connected components (i.e. the components with very high correlation) are uniquely labelled based on a given heuristic (i.e. a set of parameters). 
+
+
 Find Text Lines and Words 
 
 
 It finds various break points and page ends and words in a line. 
+
+
 Recognize Word Pass 1 
 
 
@@ -85,6 +92,7 @@ This Pass confirms that the word recognized in pass 1 is indeed correct. That is
 
 
 2. D. COMPONENTS AND SPECIFICATIONS 
+
 |Sl.no.|Components|Function|Link|
 |-|-|-|-|
 |1|Camera|The camera used in this project is a high resolution camera that usually suits our need (MAG PI – Compatible with Raspberry Pi). A webcam will also work with our project, but for better quality and better results, we will be using high resolution camera. MAG-PI is the camera that we are using in our project.|<https://www.raspberrypi.org/products/camera-module-v2/>|
