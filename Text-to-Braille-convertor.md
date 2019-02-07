@@ -51,22 +51,22 @@ The blocks which perform Image Acquisition, enhancement, character segmentation,
  
  
  
- 
- 
- 
- 
+ ![image](https://user-images.githubusercontent.com/47137918/52412243-3032a600-2b04-11e9-8193-c6632b0ecfc8.png)
  
  
 Figure 9 
+
 Adaptive Thresholding It is a technique Used in Pi Tesseract, where in spatial and Luminous (i.e. the variations in the intensity of light) variations are taken into account 
 Connected Component Analysis It is an algorithmic application of Graph theory where subsets of connected components (i.e. the components with very high correlation) are uniquely labelled based on a given heuristic (i.e. a set of parameters). 
 Find Text Lines and Words It finds various break points and page ends and words in a line. 
 Recognize Word Pass 1 Out of the 2 passes to recognize the word, first pass detects the word in context. And passes it further to pass 2. 
 Recognize Word Pass 2 This Pass confirms that the word recognized in pass 1 is indeed correct. That is it is used for confirmation purpose. 
 2. D. COMPONENTS AND SPECIFICATIONS 
-Camera The camera used in this project is a high resolution camera that usually suits our need (MAG PI – Compatible with Raspberry Pi). A webcam will also work with our project, but for better quality and better results, we will be using high resolution camera. MAG-PI is the camera that we are using in our project. 
-Raspberry Pi Raspberry Pi is a very widely used Micro-Controller , especially for Image Processing Purposes, As it makes the task very easy 
-Push Button Switches These are used to pop up the Braille script that we are going to output. In all there are 6 such switches 
+|Sl.no.|Components|Function|Link|
+|------|------|------|------|
+|1|Camera|The camera used in this project is a high resolution camera that usually suits our need (MAG PI – Compatible with Raspberry Pi). A webcam will also work with our project, but for better quality and better results, we will be using high resolution camera. MAG-PI is the camera that we are using in our project.|<https://www.raspberrypi.org/products/camera-module-v2/>|
+|2|Raspberry Pi|Raspberry Pi is a very widely used Micro-Controller , especially for Image Processing Purposes, As it makes the task very easy|<https://www.raspberrypi.org/>|
+|3|Push Button Switches|These are used to pop up the Braille script that we are going to output. In all there are 6 such switches|<https://en.wikipedia.org/wiki/Push-button> 
 3. SYSTEM DESIGN IN EAGLE Given below is circuit diagram of our system: 
  
  
