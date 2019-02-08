@@ -7,13 +7,13 @@
 
 Most of the Braille learning tools for Blind are expensive and This project is an low cost Electronic device which helps to learn braille.The project is a disclosure of a portable braille learning kit which is useful for visually impaired for learning braille.Currently this device supports 3 languages(Kannada,Hindi and English) and the Design, logic used in this program lets user to add any number of languages.
 
-Components/Parts used:
+|Components/Parts used:|Mechnaisms Working|
+|----------------------|------------------|
+1.Arduino uno or nano or any custom board having ATMEGA328 or any versions.|Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.
 
-1.Arduino uno or nano or any custom board having ATMEGA328 or any versions.
+2.Speaker or Audio jack|Translates an electrical signal into an audible sound|
 
-2.Speaker or Audio jack
-
-3.Memory Card module
+3.Memory Card module|Useful for projects that requires data logging.It writes and saves data using data library|
 
 4.8 Push buttons
 
