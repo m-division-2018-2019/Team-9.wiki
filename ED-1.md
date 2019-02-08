@@ -28,7 +28,7 @@ Visually impaired people
 |7.How can we make use of solar panel and batteries in the device which is used to generate a portion of the total power in order to reduce the dependency on other power sources and as well as lower the bill?|
 |Establish functions?|
 |2.Where can we store features and how can we compare them with features of input?|
-|3.How can we allot the signal and output directed to the corresponding object in the database?|
+|3.How can we allot the signal to the object in the database corresponding to the input made to flow through pins?|
 |4.How can the machine recognize the characters?|
 |5.How can the machine capture the text ,store it ,convert into digital image?|
 |6.How can the machine made to take variations in contrast ,colours and intensity of light into account?|
