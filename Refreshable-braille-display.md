@@ -6,19 +6,19 @@
 
 OpenBraille uses widely available parts on the market. Most of the components are originally used for 3D printers. The brain of the embosser is an arduino mega with a RAMPS board. The following parts are needed for the build:
 
-|Components/Parts Used|Cost|Link|
-|---------------------|----|----|
-|Arduino Mega|22,19 $ 1x 22,19 $|www.instructables.com|
-|RAMPS Board|9,95 $ 1x 9,95 $|www.instructables.com|
-|Stepper Drivers|4,49 $ 3x 13,47 $|www.instructables.com|
-|End Stops|1,49 $ 2x 2,98 $|www.instructables.com|
-|Servo Motors|4,07 $ 1x 4,07 $|www.instructables.com|
-|Steppers|15,95 $ 2x 31,90 $|www.instructables.com|
-|Clamps|1,99 $ 4x 7,96 $|www.instructables.com|
+|Components/Parts Used|Cost|Link|Mechnaisms/Working|
+|---------------------|----|----|------------------|
+|Arduino Mega|22,19 $ 1x 22,19 $|www.instructables.com|The ATmega2560 on the Mega 2560 comes preprogrammed with a bootloader that allows you to upload new code to it without the use of an external hardware programmer. |
+|RAMPS Board|9,95 $ 1x 9,95 $|www.instructables.com|a number of Arduino expansion boards can be added to the system as long as the main RAMPS board is kept to the top of the stack.|
+|Stepper Drivers|4,49 $ 3x 13,47 $|www.instructables.com|A stepper drive is the driver circuit that controls how the stepper motor operates. Stepper drives work by sending current through various phases in pulses to the stepper motor. |
+|End Stops|1,49 $ 2x 2,98 $|www.instructables.com|We can hook up a board using a 3 power cable|
+|Servo Motors|4,07 $ 1x 4,07 $|www.instructables.com|The servo circuitry is built right inside the motor unit and has a positionable shaft, which usually is fitted with a gear (as shown below). The motor is controlled with an electric signal which determines the amount of movement of the shaft.|
+|Steppers|15,95 $ 2x 31,90 $|www.instructables.com|They are typically digitally controlled as part of an open loop system for use in holding or positioning applications.
+|Clamps|1,99 $ 4x 7,96 $|www.instructables.com|A clamping circuit (also known as a clamper) will bind the upper or lower extreme of a waveform to a fixed DC voltage level. These circuits are also known as DC voltage restorers. Clampers can be constructed in both positive and negative polarities.|
 |Lead screw Rods|13,53 $ 2x 27,06 $|www.instructables.com|
-|Pillow Block|2,99 $ 4x 11,96 $|www.instructables.com|
-|Linear Bearings|3,99 $ 4x 15,96 $|www.instructables.com|
-|Coupler|6,19 $ 2x 12,38 $|www.instructables.com|
+|Pillow Block|2,99 $ 4x 11,96 $|www.instructables.com|Pillow block bearing mounts attach to the outside of a channel and can be used as simple hinges. ... Actobotics is a robotics building system based around extruded aluminum channels, gears, precision shafts, and ball bearings.|
+|Linear Bearings|3,99 $ 4x 15,96 $|www.instructables.com|It is called a linear circuit because the output of such a circuit is a linear function of its inputs. ... Linear circuits are important because they can amplify and process electronic signals without distortion.|
+|Coupler|6,19 $ 2x 12,38 $|www.instructables.com|Coupling (electronics) ... Coupling is also the transfer of electrical energy from one circuit segment to another. For example, energy is transferred from a power source to an electrical load by means of conductive coupling, which may be either resistive or hard-wire.|
 |Screws|9,99 $ 1x 9,99 $|www.instructables.com|
 |Power Supply|-|www.instructables.com|
 
