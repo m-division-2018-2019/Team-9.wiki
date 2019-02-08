@@ -26,7 +26,7 @@ manuals,brochures,receipts,class handouts and more?|
 |4.What can be the size of the device?|
 |5.How the machine can be made within the budget of 6000?|  
 |6.How can we make the device rechargeable?|
-|7.How can we make use of solar panels in the device which is used to generate a portion of the total power in order to reduce the dependency on other power sources and as well as lower the bill?|
+|7.How can we make use of solar batteries in the device which is used to generate a portion of the total power in order to reduce the dependency on other power sources and as well as lower the bill?|
 |1.Where can we store features and how can we compare them with features of input?|Establish functions?|
 |2.How can we allot the signal and output directed to the corresponding object in the database?|
 |3.How can the machine recognize the characters?|
@@ -53,7 +53,7 @@ manuals,brochures,receipts,class handouts and more?|
 |2.A child starts identifying alphabets,numbers and colours beginning from 3 years|The device is most suitable from the age of 3|
 |3.Based on the cost of competing products in the market|Cost of the device should lie in the range of Rs 5,000 to Rs 6000|
 |4.Child has tendency to take the attractive and colorful things to mouth|Material used should be non toxic and should not have sharp edges|
-|5.Power saving|Materials such as solar panels can be used|
+|5.Power saving|Materials such as solar batteries can be used|
 
 **1.1 List of design objectives**
 a.Device must be made safe(use of non toxic material,no sharp edges).
