@@ -21,40 +21,48 @@ CD drive stepper motor slider linear guide micro|A stepper drive is the driver c
 
  
 
-# Making of project
+
 # Step 1: Part 1 : Creating Liner Motion for Writer
 ![](https://cdn.instructables.com/F7D/ASO7/JHKU0I23/F7DASO7JHKU0I23.LARGE.jpg)
 ![](https://cdn.instructables.com/F53/JY4I/JHKU0I5K/F53JY4IJHKU0I5K.LARGE.jpg)
+We need to and fro motion to write the stuff in the paper. There is plenty of videos are out there to create such mechanical motion using different methods. But by using stepper motor we can do it very easily with high accuracy.
+
+So to avoid mechanical stuff creation I used stepper motor which is coming with a slider, you can build it your own, if you are interested building your own then you can follow this link.
+
+Once the mechanical part is done we have to follow steps to do the electrical configuration
+
+Follow the image do the circuit configuration.
+Make sure to put
+Pin 6: Enable
+Pin 5: Step
+Pin 4: Direction
+Upload the code of basicMove2 in your Arduino nano and open the serial monitor and use "f" for forwarding and " "b" backward and test your circuit. check are you able to achieve proper linear motion or not with accuracy.
+You can use series of fbfbffbbfffbbb like command too.
 
 # Part 2 : Writer Head (Up and Down Motion)
 ![](https://cdn.instructables.com/FCE/JWNT/JHKU0IBC/FCEJWNTJHKU0IBC.LARGE.jpg)
 ![](https://cdn.instructables.com/F8J/R066/JHKU0IE5/F8JR066JHKU0IE5.LARGE.jpg)
+There are different ways of doing up and down motion. You can do it by using a solenoid actuator. But here I'm using a simple pen for it with help of a servo motor.
+
+Take any simple ball pen having a removable refill.
+Create a hole in the top after pushing the refill inside, make sure your hole should go through both sides of pen and refill.
+Create another hole in the refill and attach a string to it.
+Put the refill back, and create a hole in pen below the refile hole make sure to do it at least 2-3 cm lower than the refile.
+Now tie an elastic rubber on top through pen and refile.
+Use the 180 degrees Servo motor, and set it to 0 degrees and attach the string to the nob.
+Now when the nob rotates anti-clockwise 180, the refill will be pulled out and when it will move back to 0 degrees because of the elastic band on the top it will move back inside.
+Attach the signal pin to pin number 8 in Arduino nano.
+Upload the code of basicMove2 in your Arduino nano and open the serial monitor and use "n" and test your circuit.
+You can use series of nnnnnnnnn command too, and check if it is working or not.
+Increase decrease rotation angle to get desire motion.
+
 
 # Part 3: Paper Roller
 ![](https://cdn.instructables.com/F6W/ZMZ1/JHKU0I3C/F6WZMZ1JHKU0I3C.LARGE.jpg)
 ![](https://cdn.instructables.com/FSU/38B6/JHKU0I3O/FSU38B6JHKU0I3O.LARGE.jpg)
+Now the paper roller, it is the most interesting and challenging part.
 
-# Part 4 : Bluetooth Module Integration 
-![](https://cdn.instructables.com/FOL/CMJJ/JHKU0I24/FOLCMJJJHKU0I24.LARGE.jpg)
-
-# Part 5 : Assemble All
-![](https://cdn.instructables.com/FM4/WMWR/JHKU0I59/FM4WMWRJHKU0I59.LARGE.jpg)
-https://cdn.instructables.com/FFE/G0QI/JHKU2OCZ/FFEG0QIJHKU2OCZ.LARGE.jpg
-![](https://cdn.instructables.com/FFE/G0QI/JHKU2OCZ/FFEG0QIJHKU2OCZ.LARGE.jpg)
-
-# Part 6: Make the Circuit Compact
-![](https://cdn.instructables.com/FPA/1FEG/JHUTPWXL/FPA1FEGJHUTPWXL.LARGE.jpg)
-
-
-
-
-We need to and fro motion to write the stuff in the paper.But by using stepper motor we can do it very easily with high accuracy.There are different ways of doing up and down motion.You can do it by using a solenoid actuator. We can use a simple pen with the help of servo motor.Take any simple ball pen having a removable refill.Now tie an elastic rubber on top through pen and refile.
-Use the 180 degrees Servo motor, and set it to 0 degrees and attach the string to the nob.
-Now when the nob rotates anti-clockwise 180, the refill will be pulled out and when it will move back to 0 degrees because of the elastic band on the top it will move back inside.
-Attach the signal pin to pin number 8 in Arduino nano.
-Upload the code of basic Move 2 in your Arduino nano and open the serial monitor and use "n" and test your circuit.
-You can use series of n command too, and check if it is working or not.
-Increase decrease rotation angle to get desire motion.Remove the injection syringe rubber.
+Remove the injection syringe rubber.
 Cut the plastic gear to circle.
 Put it in the rubber and apply some glue.
 Attach it the servo and secure it with glue.
@@ -64,11 +72,39 @@ Upload the code of basicMove2 in your Arduino nano and open serial monitor and u
 You can use series of pppppppppp command too, and check if it is working or not.
 Increase decrease rotation angle to get desired speed.
 Try to adjust the speed by changing the potentiometer which is present inside the servo.
-Make the rotation in same direction and speed (this is the most important and tedious work).The circuit configuration should be made.It will help you to send voice command using the Arduino Voice Control.
-You can search for "Arduino Bluetooth module hc-05" in google you will get cool examples.Assemble all the parts to complete the project.
+Make the rotation in same direction and speed (this is the most important and tedious work).
+
+# Part 4 : Bluetooth Module Integration 
+![](https://cdn.instructables.com/FOL/CMJJ/JHKU0I24/FOLCMJJJHKU0I24.LARGE.jpg)
+This part is the easiest part.
+
+Do the above circuit configuration and it is done.
+It will help you to send voice command using the Arduino Voice Control.
+You can search for "Arduino Bluetooth module hc-05" in google you will get cool examples.
 
 
-      Open Brallie.ino file, open the serial monitor of Arduino IDE.
+# Part 5 : Assemble All
+![](https://cdn.instructables.com/FM4/WMWR/JHKU0I59/FM4WMWRJHKU0I59.LARGE.jpg)
+https://cdn.instructables.com/FFE/G0QI/JHKU2OCZ/FFEG0QIJHKU2OCZ.LARGE.jpg
+![](https://cdn.instructables.com/FFE/G0QI/JHKU2OCZ/FFEG0QIJHKU2OCZ.LARGE.jpg)
+Clean the sheet.
+Using double tape, add servos motor as shown in the figure.
+Attach extra plastic piece on the linear slider and place it on top of two servos.
+Make sure to put it parallel with the paper roller.
+Now attach the pen head, make sure it should not touch the surface and on servo rotation it should punch a hole on the tape.
+Attach the pin Arduino nano.
+Upload the code of basicMove2 in your Arduino nano.
+Open serial monitor and check all the commands
+f for forwarding
+b for back
+p for paper rolling
+n for moving pen to up and down.
+Once all the function verified now it is ready to for printing Braille.
+
+# Part 6: Make the Circuit Compact
+![](https://cdn.instructables.com/FPA/1FEG/JHUTPWXL/FPA1FEGJHUTPWXL.LARGE.jpg)
+Step 8: Lets Print Braille
+Open Brallie.ino file, open the serial monitor of Arduino IDE.
 Put the paper under the rolling paper motor.
 Send some space i.e (" ") in the command and click enter.
 Paper will slide inside.
@@ -83,3 +119,7 @@ Line gap between braille first two dots to next two dots rows : int paperLine = 
 Speed of linear slider : int stepperDelay = 500;
 Speed of writer head : int servodelay = 500;
 Number of character per line : int n = 10;
+
+
+
+
