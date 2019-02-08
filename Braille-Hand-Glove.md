@@ -26,6 +26,10 @@ A total of six vibration motors are used in the project. the vibration motors ar
 
 ![](https://cdn.instructables.com/F0H/A0HG/I5J577H5/F0HA0HGI5J577H5.LARGE.jpg)
 
+![](https://cdn.instructables.com/FYF/SMTI/I5J577HU/FYFSMTII5J577HU.LARGE.jpg)
+
+![](https://cdn.instructables.com/FCR/3ODZ/I5J577II/FCR3ODZI5J577II.LARGE.jpg)
+
 Place the slot sensors on the glove as shown in the figure.
 The circuit for slot sensors is as shown in the figure.
 
