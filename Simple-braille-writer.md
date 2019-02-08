@@ -21,7 +21,32 @@ CD drive stepper motor slider linear guide micro|A stepper drive is the driver c
 
  
 
-Making of project
+# Making of project
+# Step 1: Part 1 : Creating Liner Motion for Writer
+![](https://cdn.instructables.com/F7D/ASO7/JHKU0I23/F7DASO7JHKU0I23.LARGE.jpg)
+![](https://cdn.instructables.com/F53/JY4I/JHKU0I5K/F53JY4IJHKU0I5K.LARGE.jpg)
+
+# Part 2 : Writer Head (Up and Down Motion)
+![](https://cdn.instructables.com/FCE/JWNT/JHKU0IBC/FCEJWNTJHKU0IBC.LARGE.jpg)
+![](https://cdn.instructables.com/F8J/R066/JHKU0IE5/F8JR066JHKU0IE5.LARGE.jpg)
+
+# Part 3: Paper Roller
+![](https://cdn.instructables.com/F6W/ZMZ1/JHKU0I3C/F6WZMZ1JHKU0I3C.LARGE.jpg)
+![](https://cdn.instructables.com/FSU/38B6/JHKU0I3O/FSU38B6JHKU0I3O.LARGE.jpg)
+
+# Part 4 : Bluetooth Module Integration 
+![](https://cdn.instructables.com/FOL/CMJJ/JHKU0I24/FOLCMJJJHKU0I24.LARGE.jpg)
+
+# Part 5 : Assemble All
+![](https://cdn.instructables.com/FM4/WMWR/JHKU0I59/FM4WMWRJHKU0I59.LARGE.jpg)
+https://cdn.instructables.com/FFE/G0QI/JHKU2OCZ/FFEG0QIJHKU2OCZ.LARGE.jpg
+![](https://cdn.instructables.com/FFE/G0QI/JHKU2OCZ/FFEG0QIJHKU2OCZ.LARGE.jpg)
+
+# Part 6: Make the Circuit Compact
+![](https://cdn.instructables.com/FPA/1FEG/JHUTPWXL/FPA1FEGJHUTPWXL.LARGE.jpg)
+
+
+
 
 We need to and fro motion to write the stuff in the paper.But by using stepper motor we can do it very easily with high accuracy.There are different ways of doing up and down motion.You can do it by using a solenoid actuator. We can use a simple pen with the help of servo motor.Take any simple ball pen having a removable refill.Now tie an elastic rubber on top through pen and refile.
 Use the 180 degrees Servo motor, and set it to 0 degrees and attach the string to the nob.
