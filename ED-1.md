@@ -93,11 +93,11 @@ Based on the information gathered through interaction with client,initial survey
 **1.4 Establish functions**
 1.Create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time.
 
-2.Store features and compare them with features of input using Databases and PI Tesseract.
+2.Store features and compare them with features of input using Databases and PyTesseract.
 
-3.Allot the signal and directed output to the corresponding object in the database using PI Tesseract which is is an optical Character Recognizer.
+3.Allot the signal and directed output to the corresponding object in the database using PyTesseract which is is an optical Character Recognizing tool for python.
 
-4.Machine recognize the characters using PI Tesseract and converts into ASCII.
+4.Machine recognize the characters using PyTesseract and converts into ASCII.
 
 5.Machine captures the text ,store it ,convert into digital image using camera(MAG-PI compatible with Raspberry PI MC interfaced) ,Database systems and Raspberry PI Microcontroller respectively.
 
@@ -105,9 +105,9 @@ Based on the information gathered through interaction with client,initial survey
 
 7.Algorithm may be used to convert ASCII(from text) to Braille language is fed into microcontroller.
 
-8.Machine made to recheck that recognized text is correctly recognized or no using algorithmic application of graph theory fed in PI Tesseract.
+8.Machine made to recheck that recognized text is correctly recognized or no using algorithmic application of graph theory fed in PyTesseract.
 
-9.Text to be broken into tokens using PI Tesseract OCR.
+9.Text to be broken into tokens using PyTesseract OCR.
 
 10.Machine filters ,enhances and breaks into segments the digital image generated using interface system having MAG-PI camera and Raspberry PI microcontroller.
 
