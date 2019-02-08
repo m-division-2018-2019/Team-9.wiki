@@ -43,6 +43,8 @@ Visually impaired people
 |15.How can the processing take place and what device can be used?|
 |16.How can the code burned to the development board?|
 |17.How we supply power to machine and how can the voltage be regulated.|
+|18.How can we make use of servo motor to have to have rotational motion.|
+|19.How can we make use of stepper motor to create linear motion for writer.|
 
 
 
