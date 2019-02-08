@@ -84,7 +84,7 @@ Based on the information gathered through interaction with client,initial survey
 **"Design a device for visually impaired which should be safe,affordable and child friendly".**
 
 1.3 Identify constraints
-1.Cost of the device should not exceed Rs 12000/-
+1.Cost of the device should not exceed Rs 6000/-
 2.It should fit in a child's hand.
 
 **Revised Problem Definition:"Design a device for the visually impaired from the age of 3 which should be safe,affordable and child friendly".Cost of the device should not exceed Rs 6000/- and its size equal to a child's hand."**
