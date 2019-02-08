@@ -1,10 +1,10 @@
 Introduction
+    The fascinating triangle of conversion technologies arise between text,speech and braille.These are enabling technologies that allow speech to be converted into text as might happen in the creation of a letter,that allows text to
+be converted into speech as might happen in the reading of a book for enjoyment and then,the additional steps taking text
+into braille for the braille user.The every day application of these technologies in making information and computers
+accessible to the visually impaired is an important  assistive technology area.
 
-
-
-    The fascinating triangle of conversion technologies arise between text,speech and braille. These are enabling technologies that allow speech to be converted into text as might happen in the creation of a letter , that allows text to be converted into speech as might happen in the reading of a book for enjoyment and then , the additional steps taking text into braille for the braille user.The every day application of these technologies in making information and computers accessible to the visually impaired is an important  assistive technology area.
-
-    The spectral analysis of speech is an important theoretical and practical component of this introductory material.Then this is followed by sections that examine the three technologies , speech-to-text ,text-to-speech and braille conversion in detail.These sections describe the technological principles used and the equipment and applications that follow . The section on braille conversion  has additional material on more specialized braille application like braille refreshable dispalys , reading machines and access to telecommunication devices.
+   The spectral analysis of speech is an important theoretical and practical component of this introductory material.Then this is followed by sections that examine the three technologies,speech-to-text,text-to-speech and braille conversion in detail.These sections describe the technological principles used and the equipment and applications that follow.The section on braille conversion  has additional material on more specialized braille application like braille refreshable dispalys,reading machines and access to telecommunication devices.
 
 
 column 1|column 2|column 3
@@ -23,9 +23,7 @@ CD drive stepper motor slider linear guide micro|A stepper drive is the driver c
 
 Making of project
 
-
-
-     We need to and fro motion to write the stuff in the paper.But by using stepper motor we can do it very easily with high accuracy.There are different ways of doing up and down motion. You can do it by using a solenoid actuator. We can use a simple pen with the help of servo motor.Take any simple ball pen having a removable refill.Now tie an elastic rubber on top through pen and refile.
+We need to and fro motion to write the stuff in the paper.But by using stepper motor we can do it very easily with high accuracy.There are different ways of doing up and down motion.You can do it by using a solenoid actuator. We can use a simple pen with the help of servo motor.Take any simple ball pen having a removable refill.Now tie an elastic rubber on top through pen and refile.
 Use the 180 degrees Servo motor, and set it to 0 degrees and attach the string to the nob.
 Now when the nob rotates anti-clockwise 180, the refill will be pulled out and when it will move back to 0 degrees because of the elastic band on the top it will move back inside.
 Attach the signal pin to pin number 8 in Arduino nano.
