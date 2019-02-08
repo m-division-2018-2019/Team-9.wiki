@@ -23,15 +23,14 @@ Visually impaired people
 |2.In what duration do you want the product?|
 |3.What shape and materials can the device be made of?|
 |4.What can be the size of the device?|
-|5.The budget should not exceed |
+|5.How the machine can be made within the budget of 6000?|  |
 |6.How can we make the device rechargeable?|
 |7.How can we make use of solar panels in the device which is used to generate a portion of the total power in order to reduce the dependency on other power sources and as well as lower the bill?|
 |Establish functions?|
-|1.How to create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time?
 |2.Where can we store features and how can we compare them with features of input?|
 |3.How can we allot the signal and output directed to the corresponding object in the database?|
 |4.How can the machine recognize the characters?|
-|5.How can the machine capture the text ,store it ,convert into digital image.|
+|5.How can the machine capture the text ,store it ,convert into digital image?|
 |6.How can the machine made to take variations in contrast ,colours and intensity of light into account?|
 |7.What algorithm may be used to convert ASCII(from text) to Braille language?|
 |8.How can the machine made to recheck that recognized text is correctly recognized or no?|
