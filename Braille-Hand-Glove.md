@@ -6,6 +6,9 @@
 The six dots forming the cell permit sixty three different patterns of dot arrangements. It is matched with alphabets, numbers and special symbols of the English language. The Braille glove contains six vibration motors. These are fixed in five fingers and center palm. The basic technique used in the hand glove based on retrieval value of English letter value from the user typed in the keyboard. It is converted into Braille value and activated the corresponding motors. So based on the position of vibration the blind person can understand the value of the letter. For example if the user can type the letter “r”. It is converted int Braille value as 1,2,3,5 and this value activates the corresponding motors in Braille hand glove. This conversion program in written in high tech C language and it is recorded in micro controller of the hand glove. Any blind person can wear this glove in right hand, and understand the English letters through vibration instead of touch the Braille sheet. Similarly the whole word or sentence is converted into Braille vibration and send to blind person. Based on this method the visible person and deaf and blind person can communicate effectively. 
  
 # Design Concept
+
+![image](https://user-images.githubusercontent.com/47137918/52457393-8690fa80-2b7f-11e9-8d4d-babdb4d92a95.png)
+
 ## Step 1:List of Components
 
 
