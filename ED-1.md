@@ -23,6 +23,8 @@ Visually impaired people
 |9.How to make circuit compact?|
 |10.How to integrate the bluetooth module?|
 |11.How to make the paper to roll automatically after each sentence?|
+
+
 |1.How the gap between the columns made?|Identify constraints|
 |2.How much is the line gap needed between braille first two dots to next two dots rows?|
 |3.How to increase the speed of the line slider?|
@@ -31,11 +33,12 @@ Visually impaired people
 |6.How many characters can be stored in memory?|
 |7.How many letters are punched per minute?|
 |8.How many languages can be stored in the memory?|
+
 |1.How to write the stuff on the paper using a pen or a needle?|Establish functions?|
 |2.Where can we store features and how can we compare them with features of input?|
 |3.How the pen can move up and down to punch the letters?|
 |4.How can the machine recognize the characters?|
-|5.How can the machine recognize the voice,store it,convert into Braille script?|
+|5.How can the machine recognize the voice ,store it ,convert into Braille script?|
 |6.How can the machine made to recheck that recognized text is correctly recognized or no?|
 |7.How can the speech be broken into tokens?|
 |8.How can the machine recognize edges of page and spaces or gaps?|
