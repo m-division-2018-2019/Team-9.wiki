@@ -13,7 +13,7 @@ Visually impaired people
 |Questions such as|This question helps the designer to|
 |-----|----|
 |1.How to convert speech to braille?|Establish client's objectives|
-|2.How to make the best use of google assisstant?|
+|2.How to make the best use of google assistant?|
 |3.How to familiarize the visually impaired people with electronic devices of the modern world?|
 |4.How to increase the output rate(punching speed) of a device?|
 |5.How to write the most efficient code to achieve proper linear motion?|
@@ -59,7 +59,7 @@ Visually impaired people
 
 **1.1 List of design objectives** 
 a.Device must be accurate in punching the exact words said.
-b.Device should consist of AI powered virtual assisstant.
+b.Device should consist of AI powered virtual assistant.
 c.Device should store as many characters as it can.
 d.To maximize the speed of punching the letters.
 
@@ -67,12 +67,12 @@ d.To maximize the speed of punching the letters.
 **1.2 Prioritize the identified design objectives**
 
 
-|Goals    |Safety    |Affordable        |portable  |user friendly|Score  |
+|Goals    |Accuracy of Punching    |AI Powered Virtual Reality Assistant  |Memory |Punching Speed|Score  |
 |---------|----------|------------------|----------------|--------|------|
-|Safety   |***       |1                 |1               |1       |3     |
-|Affordable|0        |***               |0               |1       |1     |
-|Portable|0          |1                 |***             |1       |2     |
-|User friendly|0     |0                 |0               |***     |0     |
+|Accuracy of Punching   |***       |0               |1               |1       |2    |
+|AI Powered Virtual Reality Assistant |1       |***               |1  | 1                  |3   |
+|Memory|0          |0               |***             |0      |0   |
+|Punching Speed|0     |0                 |1              |***     |1    |
 
 
 The objectives in order of decreasing value of importance and the list is
@@ -129,5 +129,5 @@ Based on the information gathered through interaction with client,initial survey
 
 18.Hyperterminal used to display text if we want to in PC.
 
-Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 6000/- 
+**Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 6000/-** 
 
