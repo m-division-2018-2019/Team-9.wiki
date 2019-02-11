@@ -1,2 +1,2 @@
 Problem definition:
-         We want a device that converts speech to braille language which makes the best use of google assistant and the device should als
+         We want a device that converts speech to braille language which makes the best use of google assistant and the device should also have increased output rate it should be have most efficient code to achieve proper linear motion with high rate of accuracy.The device has some constraints like the gap between columns and the line gap needed between braille first two dots to next two dot rows and the speed of line slider
