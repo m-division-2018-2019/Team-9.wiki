@@ -7,3 +7,14 @@ column 1|column 2
 input |output
 power supply|notification
 voice command|voice converted to braille
+
+Task 2.3 List the functions of the system 
+* Store features and compare with input features.
+* Move up and down to punch letters.
+* Recognize letters.
+* Recognize voice and convert it into braille.
+* Recheck that recognized text is correct or not.* 
+* Break speech into tokens.
+* Machine should recognize edge of page and space.
+* Recognized voice should be stored.
+* Punch letters accurately.
