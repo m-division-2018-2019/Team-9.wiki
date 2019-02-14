@@ -18,3 +18,5 @@ Task 2.3 List the functions of the system
 * Machine should recognize edge of page and space.
 * Recognized voice should be stored.
 * Punch letters accurately.
+
+2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user action)
