@@ -100,10 +100,8 @@ Based on the information gathered through interaction with client,initial survey
 6.Machine made to recheck that recognized speech is correctly recognized.
 7.Text to be broken into tokens and then to convert it into braille.
 8.Machine recognizes edges of page and spaces or gaps using edge detection methods.
-9.Recognized image be made to store in database systems.
+9.Recognized speech be made to store in database systems.
 10.Data can be transmitted without wires from phone to processing system and then to machine through Trans-reciever(radio frequency module).
 11.DC Battery can be used to supply power to machine and regulated using some voltage regulator IC's.
-12.Hyperterminal used to display text if we want to in PC.
 
-**Revised Problem Definition:** "Design a device for the visually impaired which should be accurate with fast punching speed,good memory and driven by AI Powered Virtual Reality Assistant,for which the cost should not exceed Rs 6000/- and should understand English language made to take variations in contrast ,colours and intensity of light  "
-
+**Revised Problem Definition:** "Design a device for the visually impaired which should be accurate with fast punching speed,good memory and driven by AI Powered Virtual Reality Assistant,for which the cost should not exceed Rs 6000/- and should understand English language änd machine recognizes edges of page and spaces or gaps using edge detection methods.
