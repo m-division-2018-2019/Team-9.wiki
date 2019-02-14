@@ -21,7 +21,7 @@ Visually impaired people
 |7.How can we achieve to and fro motion of a needle or a pen for punching the letters accurately?|
 |8.How to produce up and down motion of a pen or a needle?|
 |9.How to make circuit compact?|
-|10.How to integrate the bluetooth module?|
+|10.How to integrate the Bluetooth module?|
 |11.How to make the paper to roll automatically after each sentence?|
 |1.How the gap between the columns made?|Identify constraints|
 |2.How much is the line gap needed between braille first two dots to next two dots rows?|
@@ -52,9 +52,8 @@ Visually impaired people
 |Observation and from Lit.Survey|Requirements|
 |----|----|
 |1.The Braille generator should be easily carried by the people.|The device should be portable|
-|2.A child starts identifying alphabets,numbers and colours beginning from 3 years|The device is most suitable from the age of 3|
-|3.Based on the cost of competing products in the market|Cost of the device should lie in the range of Rs 5,000 to Rs 6000|
-|4.Child has tendency to take the attractive and colorful things to mouth|Material used should be non toxic and should not have sharp edges|
+|2.Based on the cost of competing products in the market|Cost of the device should lie in the range of Rs 5,000 to Rs 6000|
+|4.The device is used by the visually impaired|Material used should be non toxic and should not have sharp edges|
 |5.Power saving|Materials such as solar panel and batteries can be used|
 
 **1.1 List of design objectives** 
@@ -76,58 +75,35 @@ d.To maximize the speed of punching the letters.
 
 
 The objectives in order of decreasing value of importance and the list is
-1.Safety
-2.Affordable
-3.Portable
-4.User friendly
+1.AI Powered Virtual Reality Assistant
+2.Accuracy of Punching
+3.Punching Speed
+4.Memory
 
 Based on the information gathered through interaction with client,initial survey and completing phase 
 1.1 the problem definition is formulated as follows
 
-**"Design a device for visually impaired which should be safe,affordable and child friendly".**
+**"Design a device for visually impaired which should be accurate with fast punching speed,good memory and driven by AI Powered Virtual Reality Assistant".**
 
 1.3 Identify constraints
-1.Cost of the device should not exceed Rs 12000/-
-2.It should fit in a child's hand.
+1.Cost of the device should not exceed Rs 6000/-
+2.It should understand English language.
 
-**Revised Problem Definition:"Design a device for the visually impaired from the age of 3 which should be safe,affordable and child friendly".Cost of the device should not exceed Rs 6000/- and its size equal to a child's hand."**
+**Revised Problem Definition:"Design a device for the visually impaired which should be accurate with fast punching speed,good memory and driven by AI Powered Virtual Reality Assistant and the cost should not exceed Rs 6000/- and should understand English language"**
 
 **1.4 Establish functions**
-1.Create a portable,inexpensive and accessible device that could scan text and convert it to braille in real time.
+1.Create a portable,inexpensive and accessible device that recognize voice and convert it to braille in real time.
+2.Store features and compare them with features of input using Databases.
+3.Allot the signal and directed output to the corresponding object in the database.
+4.Machine recognize the characters and converts into ASCII.
+5.Algorithm may be used to convert ASCII(from text) to Braille language is fed into microcontroller.
+6.Machine made to recheck that recognized speech is correctly recognized.
+7.Text to be broken into tokens and then to convert it into braille.
+8.Machine recognizes edges of page and spaces or gaps using edge detection methods.
+9.Recognized image be made to store in database systems.
+10.Data can be transmitted without wires from phone to processing system and then to machine through Trans-reciever(radio frequency module).
+11.DC Battery can be used to supply power to machine and regulated using some voltage regulator IC's.
+12.Hyperterminal used to display text if we want to in PC.
 
-2.Store features and compare them with features of input using Databases and PyTesseract.
-
-3.Allot the signal and directed output to the corresponding object in the database using PyTesseract which is is an optical Character Recognizing tool for python.
-
-4.Machine recognize the characters using PyTesseract and converts into ASCII.
-
-5.Machine captures the text ,store it ,convert into digital image using camera(MAG-PI compatible with Raspberry PI MC interfaced) ,Database systems and Raspberry PI Microcontroller respectively.
-
-6.Machine made to take variations in contrast ,colours and intensity of light into account using PI Tesseract.
-
-7.Algorithm may be used to convert ASCII(from text) to Braille language is fed into microcontroller.
-
-8.Machine made to recheck that recognized text is correctly recognized or no using algorithmic application of graph theory fed in PyTesseract.
-
-9.Text to be broken into tokens using PyTesseract OCR.
-
-10.Machine filters ,enhances and breaks into segments the digital image generated using interface system having MAG-PI camera and Raspberry PI microcontroller.
-
-11.Machine recognizes edges of page and spaces or gaps using edge detection methods.
-
-12.Recognized image be made to store in database systems.
-
-13.GPIO pins with push button switches(6 in no.) can be used to pop as output and can  be linked to the digital image through software interface with the help of microcontroller.
-
-14.Data can be transmitted without wires from image to processing system and then to machine through Trans-reciever(radio frequency module).
-
-15.Processing can take place with help of microcontroller.
-
-16.The code burned to the development board using boot loader flashing tool.
-
-17.DC Battery can be used to supply power to machine and regulated using some voltage regulator IC's.
-
-18.Hyperterminal used to display text if we want to in PC.
-
-**Revised Problem Definition:"Design an attractive and interactive device for the visually handicapped that can provide learning platform for written text literature as well as connectable to mobile devices and computer.Material used should be nontoxic and lightweight.The size should not exceed the size of a child's hand and the cost should not exceed Rs 6000/-** 
+**Revised Problem Definition:** "Design a device for the visually impaired which should be accurate with fast punching speed,good memory and driven by AI Powered Virtual Reality Assistant,for which the cost should not exceed Rs 6000/- and should understand English language made to take variations in contrast ,colours and intensity of light  "
 
