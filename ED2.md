@@ -20,3 +20,10 @@ Task 2.3 List the functions of the system
 * Punch letters accurately.
 
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user action)
+2.4.Complete the morphological chart by exploring the other alternative means of achieving the functions.
+column 1|column 2|column 3|column 4|column 5
+--------|--------|--------|--------|--------
+Recognize text|
+Convert text to braille|
+Punch in braille format|
+
