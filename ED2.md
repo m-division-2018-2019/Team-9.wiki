@@ -1,5 +1,4 @@
 Task 2.1 Problem definition:
-
          We want a device that converts speech to braille language which makes the best use of google assistant and the device should also have increased output rate it should be have most efficient code to achieve proper linear motion with high rate of accuracy.The device has some constraints like the gap between columns and the line gap needed between braille first two dots to next two dot rows and the speed of line slider,increased speed of writer head,characters per line,characters stored in memory.The functions performed by this device are recognize the characters,recognize the voice store it and convert it to braille,it recheck the recognized text,break speech into tokens,recognize space,punch accurate letters. 
 Task 2.2 List the inputs,outputs of the system and represent black box model
 
