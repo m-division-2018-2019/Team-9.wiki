@@ -14,7 +14,7 @@ Task 2.3 List the functions of the system
 * Recognize letters.
 * Recognize voice and convert it into braille.
 * Recheck that recognized text is correct or not.* 
-* Break speech into tokens.
+* Break text into tokens.
 * Machine should recognize edge of page and space.
 * Recognized voice should be stored.
 * Punch letters accurately.
@@ -25,3 +25,6 @@ Task 2.3 List the functions of the system
 column 1|column 2|column 3|column 4|column 5
 --------|--------|--------|--------|--------
 Function|Mean 1|Mean 2|Mean 3|Mean 4
+Recognize text|
+convert text to braille|
+punch in braille format|needle|pen|stylus
