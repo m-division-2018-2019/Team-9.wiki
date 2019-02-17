@@ -1,4 +1,5 @@
 Task 2.1 Problem definition:
+
          We want a device that converts speech to braille language which makes the best use of google assistant and the device should also have increased output rate it should be have most efficient code to achieve proper linear motion with high rate of accuracy.The device has some constraints like the gap between columns and the line gap needed between braille first two dots to next two dot rows and the speed of line slider,increased speed of writer head,characters per line,characters stored in memory.The functions performed by this device are recognize the characters,recognize the voice store it and convert it to braille,it recheck the recognized text,break speech into tokens,recognize space,punch accurate letters. 
 Task 2.2 List the inputs,outputs of the system and represent black box model
 
@@ -22,9 +23,9 @@ Task 2.3 List the functions of the system
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user action)
 2.4.Complete the morphological chart by exploring the other alternative means of achieving the functions
 
-column 1|column 2|column 3|column 4|column 5
---------|--------|--------|--------|--------
-Function|Mean 1|Mean 2|Mean 3|Mean 4
-Recognize text|OCR|
+column 1|column 2|column 3|column 4|
+--------|--------|--------|---------
+Function|Mean 1|Mean 2|Mean 3
+Recognize voice|google assistant|Evernote|Dragon dictation
 convert text to braille|
 punch in braille format|needle|pen|stylus
