@@ -35,5 +35,5 @@ column 1|column 2|column 3|column 4|
 --------|--------|--------|---------
 Function|Mean 1|Mean 2|Mean 3
 Recognize voice|google assistant|Evernote|Dragon dictation
-convert text to braille|
+convert text to braille|microprocessor|translator
 punch in braille format|needle|pen|stylus
