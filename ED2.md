@@ -3,8 +3,9 @@ Task 2.1 Problem definition:
 Task 2.2 List the inputs,outputs of the system and represent black box model
 
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(7).png?raw=true)
+
 column1|column2
---------|--------
+-------|--------
 input |output
 power supply|notification
 voice command|voice converted to braille
