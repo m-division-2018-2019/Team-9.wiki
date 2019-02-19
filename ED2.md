@@ -36,5 +36,5 @@ Task 2.3 List the functions of the system
 Function|Mean 1|Mean 2|Mean 3
 --------|--------|--------|---------
 Recognize voice|google assistant|Evernote|Dragon dictation
-convert text to braille|
+convert text to braille|microprocessor|portable translator
 punch in braille format|needle|pen|stylus
