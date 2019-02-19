@@ -27,6 +27,9 @@ PUGH Chart
 |Accuracy Of Punching|9|||||
 |Punching Speed|8|||||
 |Memory|7|||||
+|+Score||||||
+|-Score||||||
+|Total||||||
 
 The Best Concept is Design Idea 
 
