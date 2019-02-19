@@ -24,6 +24,11 @@ Task 2.3 List the functions of the system
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(8).png?raw=true)
 
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user action)
+
+![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(9).png?raw=true)
+
+
+
 2.4.Complete the morphological chart by exploring the other alternative means of achieving the functions
 
 column 1|column 2|column 3|column 4|
