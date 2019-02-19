@@ -4,9 +4,9 @@ Task 2.2 List the inputs,outputs of the system and represent black box model
 
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(7).png?raw=true)
 
-
-input |output
+column 1|column 2
 --------|--------
+input |output
 power supply|notification
 voice command|voice converted to braille
 
@@ -31,10 +31,9 @@ Task 2.3 List the functions of the system
 
 2.4.Complete the morphological chart by exploring the other alternative means of achieving the functions
 
-
-
-Function|Mean 1|Mean 2|Mean 3
+column 1|column 2|column 3|column 4|
 --------|--------|--------|---------
+Function|Mean 1|Mean 2|Mean 3
 Recognize voice|google assistant|Evernote|Dragon dictation
-convert text to braille|microprocessor|portable translator
+convert text to braille|
 punch in braille format|needle|pen|stylus
