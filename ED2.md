@@ -4,7 +4,7 @@ Task 2.2 List the inputs,outputs of the system and represent black box model
 
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(7).png?raw=true)
 
-column 1|column 2
+
 --------|--------
 input |output
 power supply|notification
