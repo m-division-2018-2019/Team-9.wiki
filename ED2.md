@@ -10,6 +10,7 @@ input |output
 power supply|notification
 voice command|voice converted to braille
 code|speech to braille
+
 Task 2.3 List the functions of the system 
 * Store features and compare with input features.
 * Move up and down to punch letters.
