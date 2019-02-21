@@ -57,7 +57,7 @@ Justifications:
 | |Punching Method|0|It punches using pins|
 | |Cost|0|The device is expensive|
 |4|Use of Standard Parts|-10|It uses a lot of parts uncommon in braille generators|
-| |Portable|+9|The device occupies scarce space|
-| |Maximum Punching Speed|-8|The punching speed is relatively slow|
+| |Portable|+9|The device occupies little space|
+| |Maximum Punching Speed|-8|The punching speed is relatively low|
 | |Punching Method|+14|The punching method is unique and original|
 | |Cost|-6|The components are extremely expensive|
