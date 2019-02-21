@@ -30,7 +30,7 @@ PUGH Chart
 |Portable|9|+(9)|+(18)|Datum|+(9)|
 |Maximum Punching Speed|8|-(8)|--(-16)|Datum|-(-8)|
 |Punching Method|7|+++(21)|+(7)|Datum|++(14)|
-|Cost|6|++(6)|+(12)|Datum|-(-6)|
+|Cost|6|+(6)|+(12)|Datum|-(-6)|
 |+Score||56|47|0|23|
 |-Score||-8|-16|0|-24|
 |Total||48|31|0|-1|
