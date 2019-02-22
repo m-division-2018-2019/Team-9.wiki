@@ -45,4 +45,8 @@ Design idea 1
 Design idea 2
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/20190221_201310.jpg)
 
+Design idea 3
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/IMG-20190222-WA0006.jpg)
+
+Design idea 4
+![](https://github.com/m-division-2018-2019/Team-9/blob/master/IMG-20190222-WA0008.jpg)
