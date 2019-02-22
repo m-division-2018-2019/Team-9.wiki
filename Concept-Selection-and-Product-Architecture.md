@@ -61,3 +61,4 @@ Justifications:
 | |Maximum Punching Speed|-8|The punching speed is relatively low|
 | |Punching Method|+14|The punching method is unique and original|
 | |Cost|-6|The components are extremely expensive|
+
