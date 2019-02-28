@@ -82,6 +82,8 @@ Punch in braille format|Spacing between dots
 
 **Clustring of the system**
 
+![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(13).png)
+
 
 
 
