@@ -61,7 +61,25 @@ Justifications:
 | |Maximum Punching Speed|-8|The punching speed is relatively low|
 | |Punching Method|+14|The punching method is unique and original|
 | |Cost|-6|The components are extremely expensive|
+
+
 **Function tree**
+![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(8).png)
+
+Function|Sub function
+--------|------------
+Recognize voice|Breaking the whole speech into individual sound
+Recognize voice|The recorded speech is analysed
+Recognize text|Break text to tokens 
+Recognize text|Recognize page end and space
+Recognize text|Convert text to ASCII values
+Convert text to braille|Processing
+Convert text to braille|Translating
+Convert text to braille|Storing braille characters
+Punch in braille format|Checking accuracy
+Punch in braille format|Taking new line when needed
+Punch in braille format|Spacing between
+
 
 
 
