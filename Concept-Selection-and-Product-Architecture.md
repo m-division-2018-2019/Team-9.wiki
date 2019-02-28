@@ -62,3 +62,4 @@ Justifications:
 | |Punching Method|+14|The punching method is unique and original|
 | |Cost|-6|The components are extremely expensive|
 
+
