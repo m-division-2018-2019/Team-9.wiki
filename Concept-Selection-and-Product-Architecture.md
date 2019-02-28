@@ -78,7 +78,10 @@ Convert text to braille|Translating
 Convert text to braille|Storing braille characters
 Punch in braille format|Checking accuracy
 Punch in braille format|Taking new line when needed
-Punch in braille format|Spacing between
+Punch in braille format|Spacing between dots
+
+**Clustring of the system**
+
 
 
 
