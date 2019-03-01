@@ -1,4 +1,4 @@
-*Conceptual Design
+# Conceptual Design
 
 Below are the identified and prioritized objectives
 
@@ -24,7 +24,7 @@ Assign Weightage for the stated Objectives
 |Cost|6|
 
 
-PUGH Chart
+## PUGH Chart
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
@@ -41,7 +41,7 @@ The Best Concept is Design Idea 1
 
 
 
-Justifications:
+### Justifications:
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
