@@ -85,6 +85,7 @@ Punch in braille format|Spacing between dots
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(13).png)
 
 sl.no.|subsystems
+------|-------
 1|x-axis writing machine
 2|y-axis of writing machine
 3|z-axis (needle movement)
