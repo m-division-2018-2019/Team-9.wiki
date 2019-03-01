@@ -92,6 +92,7 @@ sl.no.|subsystems
 4|base elements
 
 x-axis writing machine|y-axis of writing machine|z-axis (needle movement)|base elements
+----------------------|-------------------------|------------------------|-------------
 Energy interaction|0|0|0
 Data interaction|1|0|0
 Material interaction|0|0|0
@@ -101,6 +102,7 @@ Explanation-The x-axis of the writing machine will have data interaction with y-
 The x-axis of writing machine will have spatial interaction with y-axis writing machine and base elements.
 
 y-axis of writing machine|x-axis writing machine|z-axis (needle movement)|base elements
+-------------------------|----------------------|------------------------|-------------
 Energy interaction|0|1|0
 Data interaction|1|1|0
 Material interaction|0|0|0
@@ -111,6 +113,7 @@ or for punching of braille characters.The y-axis of writing machine will have da
 and base elements
 
 z-axis (needle movement)|x-axis of writing machine|y-axis of writing machine|base elements
+------------------------|-------------------------|-------------------------|------------
 Energy interaction|0|0|0
 Data interaction|0|0|0
 Material interaction|0|0|0
@@ -119,6 +122,7 @@ Spatial interaction|0|1|1
 Explanation-Needle is having spatial interaction with y-axis of writing machine  and base elements like paper, card sheet etc
 
 base elements|x-axis of writing machine|y-axis writing machine|z-axis (needle movement)
+-------------|-------------------------|----------------------|-----------------------
 Energy interaction|0|0|0
 Data interaction|0|0|0
 Material interaction|0|0|0
