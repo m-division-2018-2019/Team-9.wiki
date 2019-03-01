@@ -90,7 +90,6 @@ sl.no.|subsystems
 3|z-axis (needle movement)
 4|base elements
 
-
 x-axis writing machine|y-axis of writing machine|z-axis (needle movement)|base elements
 Energy interaction|0|0|0
 Data interaction|1|0|0
@@ -99,7 +98,7 @@ Spatial interaction|1|0|1
 
 Explanation-The x-axis of the writing machine will have data interaction with y-axis of writing machine for its movement.
 The x-axis of writing machine will have spatial interaction with y-axis writing machine and base elements.
-  
+
 y-axis of writing machine|x-axis writing machine|z-axis (needle movement)|base elements
 Energy interaction|0|1|0
 Data interaction|1|1|0
