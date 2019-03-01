@@ -1,4 +1,4 @@
-Conceptual Design
+*Conceptual Design
 
 Below are the identified and prioritized objectives
 
@@ -12,6 +12,7 @@ Below are the identified and prioritized objectives
 
 5.Cost
 
+
 Assign Weightage for the stated Objectives
 
 |Objectives|Weightage|
@@ -21,6 +22,7 @@ Assign Weightage for the stated Objectives
 |Maximum Punching Speed|8|
 |Punching Method|7|
 |Cost|6|
+
 
 PUGH Chart
 
@@ -36,6 +38,8 @@ PUGH Chart
 |Total||48|31|0|-1|
 
 The Best Concept is Design Idea 1
+
+
 
 Justifications:
 
@@ -63,8 +67,10 @@ Justifications:
 | |Cost|-6|The components are extremely expensive|
 
 
+
 **Function tree**
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(8).png)
+
 
 Function|Sub function
 --------|------------
@@ -80,9 +86,11 @@ Punch in braille format|Checking accuracy
 Punch in braille format|Taking new line when needed
 Punch in braille format|Spacing between dots
 
+
 **Clustring of the system**
 
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(13).png)
+
 
 sl.no.|subsystems
 ------|-------
@@ -90,6 +98,7 @@ sl.no.|subsystems
 2|y-axis of writing machine
 3|z-axis (needle movement)
 4|base elements
+
 
 x-axis writing machine|y-axis of writing machine|z-axis (needle movement)|base elements
 ----------------------|-------------------------|------------------------|-------------
@@ -100,6 +109,8 @@ Spatial interaction|1|0|1
 
 Explanation-The x-axis of the writing machine will have data interaction with y-axis of writing machine for its movement.
 The x-axis of writing machine will have spatial interaction with y-axis writing machine and base elements.
+
+
 
 y-axis of writing machine|x-axis writing machine|z-axis (needle movement)|base elements
 -------------------------|----------------------|------------------------|-------------
@@ -112,6 +123,8 @@ Explanation-The y-axis of writing machine will have energy interaction with need
 or for punching of braille characters.The y-axis of writing machine will have data interaction with x-axis of writing machine and needle.The y-axis of writing machine is having spatial interaction with x-axis of writing machine,needle 
 and base elements
 
+
+
 z-axis (needle movement)|x-axis of writing machine|y-axis of writing machine|base elements
 ------------------------|-------------------------|-------------------------|------------
 Energy interaction|0|0|0
@@ -120,6 +133,8 @@ Material interaction|0|0|0
 Spatial interaction|0|1|1
 
 Explanation-Needle is having spatial interaction with y-axis of writing machine  and base elements like paper, card sheet etc
+
+
 
 base elements|x-axis of writing machine|y-axis writing machine|z-axis (needle movement)
 -------------|-------------------------|----------------------|-----------------------
