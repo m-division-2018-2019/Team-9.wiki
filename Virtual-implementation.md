@@ -11,6 +11,7 @@ Sl.No.|Part Name|Materials with which the part is made up of|Description about p
 8.|APP-Arduino voice control or google assistant|-|-|1|-|
 9.|Stylus or needle|metal or plastic|-|1|-|
 
+
 ![IMG-20190312-WA0003](https://user-images.githubusercontent.com/47137683/54183159-6b404480-44c9-11e9-8aae-97323cf861c6.jpg)
 
 ![IMG-20190312-WA0001](https://user-images.githubusercontent.com/47137683/54183306-e144ab80-44c9-11e9-8713-1265f061861e.jpg)
