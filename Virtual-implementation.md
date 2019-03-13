@@ -21,7 +21,7 @@ Sl.No.|Part Name|Materials with which the part is made up of|Description about p
 ![IMG-20190312-WA0005](https://user-images.githubusercontent.com/47137683/54183392-118c4a00-44ca-11e9-9d5b-f7836a0e344e.jpg)
 
 # Circuit
-![](https://github.com/m-division-2018-2019/Team-9/blob/master/IMG-20190312-WA0000.jpg)
+![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(22).png)
 
 
 # flow chart
