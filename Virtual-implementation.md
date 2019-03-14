@@ -11,14 +11,22 @@ Sl.No.|Part Name|Materials with which the part is made up of|Description about p
 8.|APP-Arduino voice control or google assistant|-|-|1|-|
 9.|Stylus or needle|metal or plastic|-|1|-|
 
+![FINAL PART 1](https://user-images.githubusercontent.com/47137683/54389543-51b81c00-46c6-11e9-9f87-1d5c89cb4ca8.jpg)
 
-![IMG-20190312-WA0003](https://user-images.githubusercontent.com/47137683/54183159-6b404480-44c9-11e9-8aae-97323cf861c6.jpg)
 
-![IMG-20190312-WA0001](https://user-images.githubusercontent.com/47137683/54183306-e144ab80-44c9-11e9-8713-1265f061861e.jpg)
-# 
-![IMG-20190312-WA0007](https://user-images.githubusercontent.com/47137683/54183342-f6b9d580-44c9-11e9-93c5-82c0a65a0462.jpg)
+![FINAL PART 2 2](https://user-images.githubusercontent.com/47137683/54389586-73190800-46c6-11e9-970c-f187a3d9c784.jpg)
 
-![IMG-20190312-WA0005](https://user-images.githubusercontent.com/47137683/54183392-118c4a00-44ca-11e9-9d5b-f7836a0e344e.jpg)
+
+![FINAL PART 3](https://user-images.githubusercontent.com/47137683/54389631-8a57f580-46c6-11e9-9a83-13c21b470ca3.jpg)
+
+
+![FINAL PART 4](https://user-images.githubusercontent.com/47137683/54389651-9c399880-46c6-11e9-8381-48330e2b056a.jpg)
+
+
+
+
+
+
 
 # Circuit
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(22).png)
