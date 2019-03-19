@@ -5,7 +5,7 @@ Sl.No.|Part Name|Materials with which the part is made up of|Description about p
 2.|Rods|steel|-|4|Cutting|
 3.|Base|Acrylic sheet|-|3|cutting and bending|
 4.|Stepper motor|-|5V 4 phase 5 wire stepper motor|2|-|
-5.|Servo motor|-|9g 360 rotation servo motor, 9g 180 rotation servo motor|1(360 degree),2(180 degree)|-|
+5.|Servo motor|-| 9g 180 rotation servo motor|1(180 degree)|-|
 6.|Micro controller|Arduino nano|-|1|-|
 7.|Bluetooth serial transmitter module|-|HC-05 module|1|-|
 8.|APP-Arduino voice control or google assistant|-|-|1|-|
