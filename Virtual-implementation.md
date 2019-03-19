@@ -17,6 +17,8 @@ Sl.No.|Part Name|Materials with which the part is made up of|Description about p
 
 ![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(11).png)
 
+![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(10).png)
+
 
 
 # Circuit
