@@ -33,5 +33,5 @@ Sl.No.|Part Name|Materials with which the part is made up of|Description about p
 
 
 # flow chart
-![](https://github.com/m-division-2018-2019/Team-9/blob/master/Screenshot%20(2).png)
+
 
