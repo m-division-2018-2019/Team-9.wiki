@@ -1,5 +1,5 @@
 The device which we are creating is a Braille generator.Braille generator are two types:
-1.Which convert text(from a particular language) to braille 
+1.Which convert text(from a particular language) to braille
 2.Which convert speech to braille.The aim of our team is to create a device which can accept speech in English language and print it(using a needle and a paper) in Braille.
 3.The speech is recorded from a laptop or a mobile phone through a  speech recognition app which sends the signals to the Bluetooth module.
 4.From the Bluetooth module the signals are sent to the arduino which gives adequate commands to the two stepper motors and the servo motor which work in unison to set the mechanism of the machine which can print the spoken words into Braille.
