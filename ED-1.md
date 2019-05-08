@@ -18,19 +18,17 @@ Visually impaired people
 |4.How to increase the output rate(punching speed) of a device?|
 |5.How to write the most efficient code to achieve proper linear motion?|
 |6.How to increase the accuracy rate of punching (that is exactly what user have said)?|
-|7.How can we achieve to and fro motion of a needle or a pen for punching the letters accurately?|
-|8.How to produce up and down motion of a pen or a needle?|
-|9.How to make circuit compact?|
-|10.How to integrate the Bluetooth module?|
-|11.How to make the paper to roll automatically after each sentence?|
+|7.How to produce up and down motion of a pen or a needle?|
+|8.How to make circuit compact?|
+|9.How to integrate the Bluetooth module?|
+
 |1.How the gap between the columns made?|Identify constraints|
 |2.How much is the line gap needed between braille first two dots to next two dots rows?|
 |3.How to increase the speed of the line slider?|
 |4.How to increase the speed of the writer head?|
 |5.How many characters per line?|  
 |6.How many characters can be stored in memory?|
-|7.How many letters are punched per minute?|
-|8.How many languages can be stored in the memory?|
+|7.How many languages can be stored in the memory?|
 |1.How to write the stuff on the paper using a pen or a needle?|Establish functions?|
 |2.Where can we store features and how can we compare them with features of input?|
 |3.How the pen can move up and down to punch the letters?|
